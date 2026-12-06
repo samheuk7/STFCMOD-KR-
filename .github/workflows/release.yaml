@@ -1,0 +1,184 @@
+name: Create Release
+
+on:
+  push:
+    tags:
+      - "v*" # v1.1.10.0 or v1.1.11.beta.1
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  create-release:
+    name: Create Release
+    runs-on: ubuntu-24.04
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Require version on its release branch
+        id: release_branch
+        shell: bash
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          branch=$(bash scripts/release-tag-hook.sh --branch-for-tag "$RELEASE_TAG")
+          git fetch --no-tags origin \
+            '+refs/heads/main:refs/remotes/origin/main' \
+            '+refs/heads/dev:refs/remotes/origin/dev'
+          commit=$(git rev-parse 'HEAD^{commit}')
+          if ! git merge-base --is-ancestor "$commit" "refs/remotes/origin/$branch"; then
+            echo "::error::$RELEASE_TAG must point to a commit on $branch. Merge the PR before tagging."
+            exit 1
+          fi
+          echo "branch=$branch" >> "$GITHUB_OUTPUT"
+
+      # Find a successful Build workflow for this exact commit.
+      #
+      # Release intentionally reuses the artifacts from CI rather than
+      # rebuilding Windows/macOS from the tag.
+      - name: Find successful Build
+        id: check_build
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_BRANCH: ${{ steps.release_branch.outputs.branch }}
+        run: |
+          set -euo pipefail
+
+          echo "Checking for successful Build workflow for commit ${{ github.sha }}..."
+
+          build_run_id="$(
+            gh api \
+              -H "Accept: application/vnd.github+json" \
+              "/repos/${{ github.repository }}/actions/runs?head_sha=${{ github.sha }}&status=success&per_page=100" \
+              --jq ".workflow_runs[] | select(.name == \"Build\" and .event == \"push\" and .head_branch == \"$RELEASE_BRANCH\") | .id" \
+              | head -n 1
+          )"
+
+          if [[ -z "$build_run_id" ]]; then
+            echo "::error::No successful $RELEASE_BRANCH push Build found for commit ${{ github.sha }}."
+            exit 1
+          fi
+
+          echo "Found successful Build run ID: $build_run_id"
+          echo "build_run_id=$build_run_id" >> "$GITHUB_OUTPUT"
+
+      # Download only release-facing CI artifacts.
+      - name: Download Windows build
+        uses: actions/download-artifact@v8
+        with:
+          name: stfc-community-mod
+          path: stfc-community-mod
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: ${{ steps.check_build.outputs.build_run_id }}
+
+      - name: Download macOS universal archive
+        uses: actions/download-artifact@v8
+        with:
+          name: stfc-community-mod-macos-universal
+          path: stfc-community-mod-macos-universal
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: ${{ steps.check_build.outputs.build_run_id }}
+
+      - name: Download macOS installer
+        uses: actions/download-artifact@v8
+        with:
+          name: stfc-community-mod-installer
+          path: stfc-community-mod-installer
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: ${{ steps.check_build.outputs.build_run_id }}
+
+      - name: Validate Build artifacts
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          test -f stfc-community-mod/version.dll
+
+          test -f \
+            stfc-community-mod-macos-universal/stfc-community-mod-macos-universal.tar.zst
+
+          test -f \
+            stfc-community-mod-macos-universal/stfc-community-mod-macos-universal.tar.zst.sha256
+
+          test -f \
+            stfc-community-mod-installer/stfc-community-mod-installer.dmg
+
+      # Legacy Windows ZIP.
+      #
+      # Keep both historical names as release assets.
+      - name: Package legacy Windows ZIPs
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          (
+            cd stfc-community-mod
+            zip -9 -q -r ../stfc-community-mod.zip .
+          )
+
+          cp \
+            stfc-community-mod.zip \
+            "stfc-community-mod-${{ github.ref_name }}.zip"
+
+      # Native Windows archive used by newer installers/updaters.
+      - name: Package Windows mod archive
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          command -v zstd >/dev/null
+
+          mkdir -p stfc-community-mod-windows-x64
+
+          tar -cf - \
+            -C stfc-community-mod \
+            version.dll \
+            | zstd -15 -T0 \
+              -o stfc-community-mod-windows-x64/stfc-community-mod-windows-x64.tar.zst
+
+          sha256sum \
+            stfc-community-mod-windows-x64/stfc-community-mod-windows-x64.tar.zst \
+            | awk '{print $1}' \
+            > stfc-community-mod-windows-x64/stfc-community-mod-windows-x64.tar.zst.sha256
+
+      - name: Check Prerelease
+        id: check-prerelease
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          if [[ "${{ github.ref_name }}" =~ ^v[0-9]+\.[0-9]+\.[0-9]+\.(alpha|beta)\.[0-9]+$ ]]; then
+            echo "prerelease=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "prerelease=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Create the release and upload every release asset in one action.
+      - name: Create Release
+        uses: ncipollo/release-action@v1
+        with:
+          tag: ${{ github.ref_name }}
+          name: ${{ github.ref_name }}
+
+          generateReleaseNotes: true
+          prerelease: ${{ steps.check-prerelease.outputs.prerelease }}
+
+          artifactErrorsFailBuild: true
+
+          artifacts: |
+            stfc-community-mod.zip
+            stfc-community-mod-${{ github.ref_name }}.zip
+            stfc-community-mod-windows-x64/stfc-community-mod-windows-x64.tar.zst
+            stfc-community-mod-windows-x64/stfc-community-mod-windows-x64.tar.zst.sha256
+            stfc-community-mod-macos-universal/stfc-community-mod-macos-universal.tar.zst
+            stfc-community-mod-macos-universal/stfc-community-mod-macos-universal.tar.zst.sha256
+            stfc-community-mod-installer/stfc-community-mod-installer.dmg
