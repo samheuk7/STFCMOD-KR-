@@ -218,8 +218,6 @@ constexpr LoadingTip kTipTexts[] = {
      15},
     {"https://stfc.pro에서 스타트렉 플릿 커맨드 236,000명 이상의 플레이어와 114개 서버의 순위 및 통계를 확인하세요.",
      50},
-    {"커뮤니티 Discord 서버에서 버그를 신고하고 기능을 요청하며 최신 모드 릴리스와 업데이트 소식을 확인하세요.",
-     10},
 };
 
 // The first loading screen of a session gets the welcome line. After that, half the transition screens keep the
@@ -233,7 +231,7 @@ struct TipPicker {
   {
     if (std::exchange(first_screen, false))
       return "스타트렉 플릿 커맨드에 오신 것을 환영합니다! Community Mod v" VER_FILE_VERSION_STR VERSION_PATCH_STR
-             "가 함께합니다. 최신 소식은 Discord에서 확인하세요!";
+             "가 함께합니다!";
     if (std::bernoulli_distribution(0.5)(random))
       return nullptr;
 

@@ -29,19 +29,16 @@ UI 배율 조절, 카메라 제어, 키보드 단축키, 화물 미리보기, �
 
 테스트 빌드는 [릴리스 목록](https://github.com/STFC-Mod/mod/releases/)에서 확인하세요.
 
-게임 업데이트로 모드가 작동하지 않으면 [STFC Community Mod Discord](https://discord.gg/PrpHgs7Vjs)의
-**#info** 채널에서 긴급 수정 버전을 확인하세요.
-
 ## 도움말
 
-- 지원이 필요하면 [Discord 서버](https://discord.gg/PrpHgs7Vjs)를 이용하세요.
+- 지원이 필요하면 [이 저장소의 이슈](https://github.com/samheuk7/STFCMOD-KR-/issues)를 이용하세요.
 - 운영체제, 게임 버전, 모드 버전과 `community_patch.log`의 관련 내용을 함께 제공하세요.
 - 자주 발생하는 문제는 [설치 안내](docs/INSTALL.md#fix-installation-problems)에서 확인할 수 있습니다.
 
 ## 프로젝트 정보
 
 프로젝트는 [코드 기여](https://github.com/STFC-Mod/mod/blob/dev/CONTRIBUTING.md)와
-[후원](https://github.com/sponsors/netniV)을 받고 있습니다.
+[후원](https://github.com/sponsors/samheuk7)을 받고 있습니다.
 
 기록된 릴리스 내역은 [변경 기록](CHANGELOG.md)을 참고하세요.
 

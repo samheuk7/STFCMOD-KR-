@@ -94,8 +94,7 @@ void LogBanner()
     spdlog::info("");
   }
   spdlog::info("Please see https://github.com/STFC-Mod/mod for latest configuration help,");
-  spdlog::info("examples and future releases, or visit the STFC Community Mod discord server");
-  spdlog::info("at https://discord.gg/PrpHgs7Vjs");
+  spdlog::info("examples and future releases.");
   LogSeparator();
 }
 

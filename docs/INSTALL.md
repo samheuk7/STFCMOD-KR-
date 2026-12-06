@@ -7,7 +7,7 @@
 **Assets**를 펼쳐 파일을 확인합니다. 버전이 표시된 ZIP과 표시되지 않은 ZIP에는 같은 파일이 들어 있습니다.
 
 릴리스 버전이 게임 업데이트와 호환되지 않으면
-[STFC Community Mod Discord](https://discord.gg/PrpHgs7Vjs)의 **#info** 채널에서 긴급 수정 버전을 확인하세요.
+[upstream 릴리스 목록](https://github.com/STFC-Mod/mod/releases/)에서 최신 수정 버전을 확인하세요.
 
 플랫폼을 선택하세요: [Windows](#install-on-windows), [macOS](#install-on-macos) 또는 [Wine](#install-under-wine).
 
@@ -136,4 +136,4 @@ Finder에서 `Library` 폴더를 숨긴 경우에도 이 방법으로 열 수 �
 공식 Scopely 런처로 게임을 다시 설치한 뒤 Community Mod 런처를 다시 여세요.
 모드 런처를 다시 설치할 필요는 없습니다.
 
-추가 지원이 필요하면 [Discord 서버](https://discord.gg/PrpHgs7Vjs)를 이용하세요.
+추가 지원이 필요하면 [이 저장소의 이슈](https://github.com/samheuk7/STFCMOD-KR-/issues)를 이용하세요.
