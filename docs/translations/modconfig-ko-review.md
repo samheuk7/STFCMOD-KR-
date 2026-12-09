@@ -414,19 +414,25 @@
 
 | 파일 | 내용 |
 |---|---|
-| `/workspace/downloads/modconfig-ko-fixes.json` | 최종 수정 139건. 사이트 `Download JSON`과 동일 포맷(`_meta` + `translations` 중첩 구조, 바뀐 잎만) |
-| `/workspace/downloads/modconfig-ko-all.json` | 765개 전체 추출본(키·영문 원문·현재 번역) |
-| `/workspace/downloads/modconfig-ko-review.md` | 이 문서 |
+| [`modconfig-ko-fixes.json`](modconfig-ko-fixes.json) | 최종 수정 139건. 사이트 `Download JSON`과 동일 포맷(`_meta` + `translations` 중첩 구조, 바뀐 잎만) |
+| [`modconfig-ko-review.md`](modconfig-ko-review.md) | 이 문서 |
+| `modconfig-ko-all.json` | 765개 전체 추출본(키·영문 원문·현재 번역). 참고용이므로 저장소 미포함 |
 
 워크숍 화면에는 번역 diff를 불러오는 기능이 없습니다(내보내기만 있음). 따라서 이 파일은 (1) 워크숍에서 항목을 직접 입력해 반영하거나, (2) 번역 유지보수자에게 그대로 전달하는 용도입니다. 외부로 전송·제출한 것은 없습니다.
 
 ### 검증
 
-```bash
-cd /workspace/stfc-i18n && python3 verify_ko.py
-```
+`modconfig-ko-fixes.json`에 대해 아래 항목을 확인했고 **오류 0건**입니다. 점검에 쓴 스크립트는 저장소에 포함하지 않았습니다.
 
-JSON 문법, `changedStrings`(139)와 실제 변경 잎 수 일치, 변경 키의 원본 존재, `{{...}}` 플레이스홀더 일치, 원문 따옴표 값 보존, 용어 잔여 0건, 리뷰 문서 건수 일치를 검사하며 **오류 0건**입니다.
+| 점검 항목 | 결과 |
+|---|---|
+| JSON 문법 | 정상 |
+| `_meta.changedStrings`(139)와 실제 변경 잎 수 일치 | 일치 |
+| 변경한 키가 원본 `en` 항목에 존재 | 전부 존재 |
+| `{{...}}` 플레이스홀더가 원문과 일치 | 일치(누락·깨짐 0건) |
+| 원문 따옴표 값(`"threshold"`, `"*"`) 보존 | 보존 |
+| 용어 잔여(§1 표의 17종) | 0건 |
+| 이 문서의 건수와 일치 | 일치 |
 
 ```
 _meta 형식 예시
