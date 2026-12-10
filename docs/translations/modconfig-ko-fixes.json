@@ -5,359 +5,170 @@
     "locale": "ko",
     "language": "한국어",
     "baseLocale": "en",
-    "generatedAt": "2026-12-09T10:05:00.000Z",
-    "changedStrings": 139
+    "generatedAt": "2026-12-10T08:49:18.791Z",
+    "changedStrings": 70
   },
   "translations": {
     "common": {
+      "workspace": {
+        "title": "설정",
+        "subtitle": "설정 편집기",
+        "unsaved": "저장하지 않은 변경 사항",
+        "downloaded": "다운로드됨",
+        "ready": "준비됨",
+        "more": "설정 작업 더 보기",
+        "viewToml": "TOML 보기",
+        "exportOptions": "내보내기 옵션",
+        "restoreDefaults": "기본값 복원",
+        "confirmReset": "모든 설정을 기본값으로 복원할까요? 이 변경 사항을 파일에 적용하려면 저장하세요.",
+        "invalidToml": "TOML이 올바르지 않습니다. 설정을 확인한 뒤 다시 시도하세요. 설정은 변경되지 않았습니다.",
+        "readError": "파일을 읽을 수 없습니다. 다시 시도하세요.",
+        "discard": "저장하지 않은 변경 사항을 버리고 이 설정을 불러올까요?",
+        "sentToLauncher": "설정을 저장하기 위해 런처로 보냈습니다.",
+        "close": "닫기",
+        "applyToml": "이 TOML 불러오기",
+        "refreshToml": "설정에서 새로 고침",
+        "search": "설정 검색…",
+        "categories": "설정 분류",
+        "searchResults": "“{{query}}”와 일치하는 설정",
+        "noResults": "“{{query}}”와 일치하는 설정이 없습니다.",
+        "saved": "저장됨",
+        "savedToFile": "{{fileName}}에 저장했습니다.",
+        "directSave": "저장하면 이 파일이 바로 업데이트됩니다.",
+        "downloadSave": "저장하면 사본을 다운로드합니다. 파일 접근으로 불러오면 지원되는 환경에서 바로 저장할 수 있습니다.",
+        "writeError": "파일을 저장할 수 없습니다. 브라우저의 파일 권한을 확인한 뒤 다시 시도하세요. 편집 내용은 그대로 남아 있습니다."
+      },
+      "dropdownOptions": {
+        "jump": "즉시 워프"
+      },
       "dropdownOptionDescriptions": {
-        "fleetLabelDetail": {
-          "compact": "항상 간략한 함대 레이블 표시",
-          "expanded": "항상 자세한 함대 레이블 표시",
-          "threshold": "설정한 확대/축소 임계값에서 자세한 표시를 간략한 표시로 전환"
+        "instantWarp": {
+          "jump": "즉시 워프 자동 선택"
         }
       },
-      "exportComments": {
-        "broughtToYouBy": "오늘의 설정 파일은 알파벳 {{letter}}과 숫자 {{number}}를 주제로 만들어졌습니다",
-        "generatedBy": "이 설정 파일은 https://modconfig.pages.dev에서 생성되었으며",
-        "reportTo": "다음 채널로 제보해 주세요:"
-      },
       "fields": {
+        "ui": {
+          "instant_warp_auto_jump": {
+            "label": "항상 즉시 워프",
+            "description": "항상 즉시 워프할 함선 선체 이름을 쉼표로 구분하세요. 모든 함선에 적용하려면 \"*\", 사용하지 않으려면 비워 두세요."
+          }
+        },
         "audio": {
-          "alert_armada_battle_lost": {
-            "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 후크가 필요합니다."
-          },
-          "alert_armada_battle_won": {
-            "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 후크가 필요합니다."
-          },
-          "alert_armada_created": {
-            "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 후크가 필요합니다."
+          "alert_victory": {
+            "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다."
           },
           "alert_defeat": {
-            "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 후크가 필요합니다."
+            "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다."
           },
-          "alert_victory": {
-            "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 후크가 필요합니다."
-          }
-        },
-        "buffs": {
-          "use_out_of_dock_power": {
-            "description": "함선이 도크에 정박해 있을 때도 도크 밖 전투력을 항상 표시합니다. 기본값은 false입니다.",
-            "label": "도크 밖 전투력 사용"
-          }
-        },
-        "control": {
-          "primary_requires_visible_target": {
-            "label": "보이는 기본 대상만 허용"
+          "alert_armada_created": {
+            "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다."
           },
-          "select_timer": {
-            "description": "함선 1~8 선택/위치 찾기의 두 번 누르기 간격입니다. 낮을수록 빠르고 높을수록 느립니다. 기본값은 500ms입니다."
-          }
-        },
-        "graphics": {
-          "default_system_zoom": {
-            "description": "0.0은 사용자 지정 확대/축소를 끕니다. 그 외에는 지정한 배율로 행성계에 진입합니다.",
-            "label": "행성계 기본 확대/축소 배율"
+          "alert_armada_battle_won": {
+            "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다."
           },
-          "free_resize": {
-            "label": "자유 크기 조절"
-          },
-          "galactic_anomaly_timer": {
-            "description": "모두 돕기, 교전, 수령 아래에 은하계 이상 현상의 남은 시간을 표시합니다.",
-            "label": "은하계 이상 현상 타이머"
-          },
-          "haven_zoom": {
-            "label": "헤이븐 최대 확대/축소 거리"
-          },
-          "interior_zoom_scale": {
-            "description": "스테이션 내부에서 축소할 때 적용할 배율입니다. 1은 게임의 기본 동작을 유지합니다. 기본값은 2입니다.",
-            "label": "스테이션 내부 확대/축소 배율"
-          },
-          "keyboard_zoom_speed": {
-            "description": "행성계 화면에서 Q/E를 사용할 때의 확대/축소 속도입니다. 기본값은 350입니다.",
-            "label": "키보드 확대/축소 속도"
-          },
-          "system_pan_momentum": {
-            "description": "행성계 화면 이동의 관성 속도입니다. 기본값은 0.4입니다.",
-            "label": "행성계 이동 관성"
-          },
-          "system_pan_momentum_falloff": {
-            "label": "행성계 이동 관성 감소"
-          },
-          "system_zoom_preset_1": {
-            "description": "행성계 화면의 F1 확대/축소 프리셋입니다.",
-            "label": "F1 확대/축소 프리셋"
-          },
-          "system_zoom_preset_2": {
-            "description": "행성계 화면의 F2 확대/축소 프리셋입니다.",
-            "label": "F2 확대/축소 프리셋"
-          },
-          "system_zoom_preset_3": {
-            "description": "행성계 화면의 F3 확대/축소 프리셋입니다.",
-            "label": "F3 확대/축소 프리셋"
-          },
-          "system_zoom_preset_4": {
-            "description": "행성계 화면의 F4 확대/축소 프리셋입니다.",
-            "label": "F4 확대/축소 프리셋"
-          },
-          "system_zoom_preset_5": {
-            "description": "행성계 화면의 F5 확대/축소 프리셋입니다.",
-            "label": "F5 확대/축소 프리셋"
-          },
-          "ui_scale_ship": {
-            "description": "행성계 화면의 함선 모델 크기 배율입니다. 기본값은 1.0입니다."
-          },
-          "use_presets_as_default": {
-            "description": "확대/축소 프리셋을 사용하면 해당 배율을 기본값으로 설정합니다."
-          },
-          "zoom": {
-            "description": "행성계 화면의 최대 확대/축소 거리입니다. 기본값은 5000입니다. 값이 높을수록 레이블이 더 먼 거리까지 표시됩니다.",
-            "label": "최대 확대/축소 거리"
-          },
-          "zoom_label_non_player_detail": {
-            "description": "행성계 화면에서 비플레이어 및 알 수 없는 함대에 표시할 레이블 상세도입니다.",
-            "label": "비플레이어 함대 레이블 상세도"
-          },
-          "zoom_label_non_player_threshold": {
-            "description": "상세도가 \"threshold\"일 때 전환할 정규화된 확대/축소 값입니다. 0은 항상 간략히, 1은 항상 자세히 표시합니다.",
-            "label": "비플레이어 함대 레이블 임계값"
-          },
-          "zoom_label_player_detail": {
-            "description": "행성계 화면에서 플레이어 함대에 표시할 레이블 상세도입니다.",
-            "label": "플레이어 함대 레이블 상세도"
-          },
-          "zoom_label_player_threshold": {
-            "description": "상세도가 \"threshold\"일 때 전환할 정규화된 확대/축소 값입니다. 0은 항상 간략히, 1은 항상 자세히 표시합니다.",
-            "label": "플레이어 함대 레이블 임계값"
+          "alert_armada_battle_lost": {
+            "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다."
           }
         },
         "patches": {
-          "galacticanomalytimerhooks": {
-            "label": "은하계 이상 현상 타이머 후크"
+          "chattitledisplayhooks": {
+            "label": "채팅 칭호 표시 패치",
+            "description": "채팅의 플레이어 칭호 표시 패치를 활성화합니다."
           },
           "havenzoomhooks": {
-            "description": "헤이븐 확대/축소 후크를 활성화합니다.",
-            "label": "헤이븐 확대/축소 후크"
+            "label": "헤이븐 확대/축소 패치",
+            "description": "헤이븐 확대/축소 패치를 활성화합니다."
           },
           "interiorzoomhooks": {
-            "description": "스테이션 내부 확대/축소 후크를 활성화합니다.",
-            "label": "스테이션 내부 확대/축소 후크"
+            "label": "스테이션 내부 확대/축소 패치",
+            "description": "스테이션 내부 확대/축소 패치를 활성화합니다."
           },
-          "revealconfirmhooks": {
-            "label": "공개 확인 후크"
+          "actionqueuerecoveryhooks": {
+            "label": "동작 대기열 복구 패치"
+          },
+          "queueaddressguardhooks": {
+            "label": "대기열 주소 보호 패치"
           },
           "thinqueueprotectionhooks": {
-            "description": "동작 대기열이 비어 가는 상황에 대한 보호를 활성화합니다.",
-            "label": "대기열 부족 보호 후크"
+            "label": "대기열 부족 보호 패치"
+          },
+          "havenhistoryhooks": {
+            "label": "헤이븐 기록 패치",
+            "description": "헤이븐 도움 기록 정렬 패치를 활성화합니다."
+          },
+          "revealconfirmhooks": {
+            "label": "공개 확인 패치"
+          },
+          "dailyfactionbulkclaimhooks": {
+            "label": "일일 진영 일괄 수령 패치"
+          },
+          "pinnedshiphooks": {
+            "label": "함선 고정 패치"
+          },
+          "bufffixhooks": {
+            "label": "버프 수정 패치"
+          },
+          "freeresizehooks": {
+            "label": "자유 크기 조절 패치"
+          },
+          "hotkeyhooks": {
+            "label": "단축키 패치"
+          },
+          "improveresponsivenesshooks": {
+            "label": "응답성 개선 패치"
+          },
+          "panhooks": {
+            "label": "화면 이동 패치"
+          },
+          "toastbannerhooks": {
+            "label": "토스트 배너 패치"
+          },
+          "uiscalehooks": {
+            "label": "UI 배율 패치"
           },
           "zoomhooks": {
-            "label": "확대/축소 후크"
-          }
-        },
-        "shortcuts": {
-          "set_zoom_default": {
-            "label": "기본 확대/축소 설정"
+            "label": "확대/축소 패치"
           },
-          "set_zoom_preset1": {
-            "label": "F1 확대/축소 프리셋 설정"
+          "loadingscreenhooks": {
+            "label": "로딩 화면 패치"
           },
-          "set_zoom_preset2": {
-            "label": "F2 확대/축소 프리셋 설정"
+          "transitionscreenhooks": {
+            "label": "전환 화면 패치"
           },
-          "set_zoom_preset3": {
-            "label": "F3 확대/축소 프리셋 설정"
+          "giftsbulkclaimhooks": {
+            "label": "선물 일괄 수령 패치"
           },
-          "set_zoom_preset4": {
-            "label": "F4 확대/축소 프리셋 설정"
+          "missionhudtweakshooks": {
+            "label": "임무 HUD 조정 패치"
           },
-          "set_zoom_preset5": {
-            "label": "F5 확대/축소 프리셋 설정"
+          "galacticanomalytimerhooks": {
+            "label": "은하계 이상 현상 타이머 패치"
           },
-          "show_awayteam": {
-            "description": "원정 팀 표시",
-            "label": "원정 팀 표시"
+          "loadingtiphooks": {
+            "label": "로딩 팁 패치"
           },
-          "show_bookmarks": {
-            "description": "북마크 표시",
-            "label": "북마크 표시"
+          "doubleclickassignshiphooks": {
+            "label": "두 번 클릭 함선 배정 패치"
           },
-          "show_events_native": {
-            "description": "이벤트로 이동 (게임 기본)",
-            "label": "이벤트로 이동 (게임 기본)"
+          "forbiddentechconfirmhooks": {
+            "label": "금지된 기술 확인 패치"
           },
-          "show_galaxy": {
-            "description": "은하계로 이동",
-            "label": "은하계로 이동"
+          "audioeventhooks": {
+            "label": "오디오 이벤트 패치"
           },
-          "show_galaxy_native": {
-            "description": "은하계로 이동 (게임 기본)",
-            "label": "은하계로 이동 (게임 기본)"
+          "artifactexchangehooks": {
+            "label": "유물 교환 패치"
           },
-          "show_lookup": {
-            "description": "⚠️ 실험 기능: 북마크 조회 화면을 표시합니다.",
-            "label": "북마크 조회 화면 표시"
+          "cargoformathooks": {
+            "label": "화물 형식 패치"
           },
-          "show_qtrials": {
-            "description": "Q의 재판으로 이동",
-            "label": "Q의 재판으로 이동"
+          "instantcargocounterhooks": {
+            "label": "즉시 화물 집계 패치"
           },
-          "show_scrapyard": {
-            "description": "고철 처리장으로 이동",
-            "label": "고철 처리장으로 이동"
-          },
-          "show_shields": {
-            "description": "휴전 방어막 선택 팝업을 엽니다.",
-            "label": "휴전 방어막으로 이동"
-          },
-          "show_stationexterior": {
-            "description": "스테이션 외부",
-            "label": "스테이션 외부"
-          },
-          "show_stationinterior": {
-            "description": "스테이션 내부",
-            "label": "스테이션 내부"
-          },
-          "show_system": {
-            "description": "행성계로 이동",
-            "label": "행성계로 이동"
-          },
-          "toggle_cargo_station": {
-            "description": "스테이션 화물을 기본으로 표시할지 전환합니다.",
-            "label": "스테이션 화물 미리보기 전환"
-          },
-          "toggle_instant_warp": {
-            "description": "즉시 워프 자동 확인을 none, warp, jump 순서로 전환합니다."
-          },
-          "ui_scaleshipdown": {
-            "label": "행성계 함선 배율 감소"
-          },
-          "ui_scaleshipup": {
-            "label": "행성계 함선 배율 증가"
-          },
-          "zoom_max": {
-            "label": "최대 확대/축소 거리"
-          },
-          "zoom_min": {
-            "label": "최소 확대/축소 거리"
-          },
-          "zoom_preset1": {
-            "label": "F1 확대/축소 프리셋"
-          },
-          "zoom_preset2": {
-            "label": "F2 확대/축소 프리셋"
-          },
-          "zoom_preset3": {
-            "label": "F3 확대/축소 프리셋"
-          },
-          "zoom_preset4": {
-            "label": "F4 확대/축소 프리셋"
-          },
-          "zoom_preset5": {
-            "label": "F5 확대/축소 프리셋"
-          },
-          "zoom_reset": {
-            "label": "확대/축소 초기화"
-          }
-        },
-        "sync": {
-          "away_assignments": {
-            "description": "원정 팀 임무 데이터를 동기화할지 설정합니다.",
-            "label": "원정 팀 임무"
-          },
-          "tech": {
-            "description": "보유 중인 금지된 기술 데이터를 동기화할지 설정합니다."
-          }
-        },
-        "ui": {
-          "auto_confirm_reveal_ability": {
-            "description": "엑셀시어 은폐 해제 디플렉터 확인 팝업을 건너뜁니다."
-          },
-          "daily_bulk_claim_factions": {
-            "label": "일괄 수령할 진영"
-          },
-          "disable_galaxy_chat": {
-            "description": "true로 설정하면 게임에서 은하계 채팅을 제거합니다.",
-            "label": "은하계 채팅 비활성화"
-          },
-          "disable_preview_locate": {
-            "description": "함선 또는 노드 미리보기 표시 중 위치 찾기를 차단합니다."
-          },
-          "disable_preview_recall": {
-            "description": "함선 또는 노드 미리보기 표시 중 귀환을 차단합니다."
-          },
-          "hud_q_trials": {
-            "label": "Q의 재판"
-          },
-          "instant_warp_auto_jump": {
-            "description": "항상 즉시 점프할 함선 선체 이름을 쉼표로 구분하세요. 모든 함선에 적용하려면 \"*\", 사용하지 않으려면 비워 두세요."
-          },
-          "instant_warp_auto_warp": {
-            "description": "항상 일반 워프할 함선 선체 이름을 쉼표로 구분하세요. 모든 함선에 적용하려면 \"*\", 사용하지 않으려면 비워 두세요."
-          },
-          "show_armada_cargo": {
-            "description": "true로 설정하면 선택한 함선/스테이션의 보상을 항상 표시합니다."
-          },
-          "show_cargo_default": {
-            "description": "true로 설정하면 선택한 함선/스테이션의 보상을 항상 표시합니다."
-          },
-          "show_hostile_cargo": {
-            "description": "true로 설정하면 선택한 함선/스테이션의 보상을 항상 표시합니다."
-          },
-          "show_player_cargo": {
-            "description": "true로 설정하면 선택한 함선/스테이션의 보상을 항상 표시합니다."
-          },
-          "show_station_cargo": {
-            "description": "true로 설정하면 선택한 함선/스테이션의 보상을 항상 표시합니다.",
-            "label": "스테이션 화물 표시"
+          "officersorthooks": {
+            "label": "장교 정렬 패치"
           }
         }
-      },
-      "version": {
-        "changes": {
-          "1_1_5_0": {
-            "comments": "생성 파일의 선택적 주석과 선택한 설정을 기억하는 기능을 추가했습니다."
-          }
-        }
-      }
-    },
-    "config": {
-      "bannerTypes": {
-        "ArmadaIncomingAttack": "아르마다 공격 임박",
-        "IncomingAttackFaction": "진영 공격 임박"
-      },
-      "subgroups": {
-        "graphics": {
-          "fleet_labels": "함대 레이블",
-          "zoom": "확대/축소"
-        },
-        "shortcuts": {
-          "zoom_presets": "확대/축소 및 프리셋"
-        }
-      }
-    },
-    "temporal": {
-      "artifacts": {
-        "columns": {
-          "disruptors": "분열기"
-        },
-        "names": {
-          "boreth": "보레스 시간 크리스탈",
-          "chroniton": "크로니톤 샘플",
-          "iconian": "이코니언 게이트웨이",
-          "kosst": "코슷 아모잔의 책",
-          "krulmuth": "Krulmuth-B 포털",
-          "nero": "네로의 트라이던트",
-          "orb_emissary": "사절의 구체",
-          "orb_prophecy": "예언의 구체",
-          "orb_time": "시간의 구체"
-        }
-      },
-      "page": {
-        "description": "보유 유물을 기준으로 시간 분열기 수를 계산합니다.",
-        "title": "시간 분열기 계산기"
-      },
-      "summary": {
-        "total": "총 시간 분열기:"
       }
     }
   }
