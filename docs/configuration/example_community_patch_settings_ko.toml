@@ -313,7 +313,7 @@ chatpatches = true
 # 채팅에서 플레이어 칭호 표시 후크를 활성화합니다.
 chattitledisplayhooks = true
 
-# 일일 목표에서 진영별 일괄 획득 기능을 활성화합니다.
+# 일일 목표에서 진영별 일괄 수령 기능을 활성화합니다.
 dailyfactionbulkclaimhooks = true
 doubleclickassignshiphooks = true
 forbiddentechconfirmhooks = true
@@ -402,7 +402,7 @@ toggle_cargo_player = "ALT-2"
 # `show_station_cargo` 표시 여부를 전환합니다.
 toggle_cargo_station = "ALT-3"
 
-# 순간 워프 자동 확인 동작을 none, warp, jump 순으로 전환합니다.
+# 즉시 워프 자동 확인 동작을 none, warp, jump 순으로 전환합니다.
 toggle_instant_warp = "ALT-I"
 
 # 미리보기가 표시된 동안 위치 찾기를 허용할지 설정합니다.
@@ -745,7 +745,7 @@ zoom_reset = "="
 always_skip_reveal_sequence = true
 auto_confirm_discovery = true
 
-# 선물 일괄 획득 패널을 자동으로 엽니다.
+# 선물 일괄 수령 패널을 자동으로 엽니다.
 auto_open_bulk_claim_flyout = false
 
 # Escape 키를 눌러도 게임 종료 확인 창이 뜨지 않게 합니다.
@@ -776,7 +776,7 @@ auto_confirm_alliance_contribution = false
 # 금지된 기술 레벨 및 등급 업그레이드를 자동으로 확인합니다.
 auto_confirm_ft_upgrade = false
 
-# 자동으로 확인할 순간 워프 동작: none, warp 또는 jump
+# 자동으로 확인할 즉시 워프 동작: none, warp 또는 jump
 #   "none" - 동작을 자동 선택하지 않고 확인 대화 상자를 표시합니다.
 #   "warp" - 일반 워프를 자동으로 선택합니다.
 #   "jump" - 순간 점프를 자동으로 선택합니다.
@@ -785,7 +785,7 @@ auto_confirm_instant_warp = "none"
 # 엑셀시어 은폐 해제 디플렉터 확인 팝업을 건너뜁니다.
 auto_confirm_reveal_ability = false
 
-# 순간 워프 팝업을 항상 표시할 함선 선체 이름을 쉼표로 구분해 입력합니다. 모든 자동 동작보다 우선합니다.
+# 즉시 워프 팝업을 항상 표시할 함선 선체 이름을 쉼표로 구분해 입력합니다. 모든 자동 동작보다 우선합니다.
 instant_warp_always_ask = ""
 
 # 항상 순간 점프할 함선 선체 이름을 쉼표로 구분해 입력합니다. 모든 함선에 적용하려면 "*", 사용하지 않으려면 비워 두세요.
@@ -815,7 +815,7 @@ default_chat_width = 0.0
 # 게임에서 은하계 채팅을 제거하려면 true로 설정하세요.
 disable_galaxy_chat = false
 
-# 게임에서 장막 채팅을 제거하려면 true로 설정하세요.
+# 게임에서 베일 채팅을 제거하려면 true로 설정하세요.
 disable_veil_chat = false
 
 # 채팅 메시지에 플레이어 칭호 행을 표시합니다.
@@ -830,7 +830,7 @@ extend_chest_purchase_max = 160
 # 하위 그룹: 일일 목표
 # ---------------------
 
-# 일일 목표를 일괄 획득할 진영을 쉼표로 구분해 입력합니다. 값이 없거나 비어 있으면 아래 기본값을 사용합니다. "none"이면 주요 진영의 일일 목표 3개를 모두 건너뜁니다. 그 밖의 일일 목표는 계속 대상이 됩니다.
+# 일일 목표를 일괄 수령할 진영을 쉼표로 구분해 입력합니다. 값이 없거나 비어 있으면 아래 기본값을 사용합니다. "none"이면 주요 진영의 일일 목표 3개를 모두 건너뜁니다. 그 밖의 일일 목표는 계속 대상이 됩니다.
 daily_bulk_claim_factions = "federation,klingon,romulan"
 
 # 세션마다 일일 목표 화면을 처음 열 때 전체 획득 토글을 켭니다.
