@@ -104,6 +104,4 @@
 
 ## 남은 정리 대상
 
-- `docs/configuration/example_community_patch_settings_ko.toml` 782·791행의 `순간 점프`: 원문 `jump` 동작을 어떻게 부를지 정한 뒤 `즉시 워프` 계열로 맞춥니다.
-- `docs/FEATURES.md`의 `장막 채팅`, `전체 획득`, `후크`: `베일 채팅`, `일괄 수령`, `패치`로 바꿉니다.
-- `docs/configuration/example_community_patch_settings_ko.toml` 836행의 `전체 획득`: `일괄 수령`으로 바꿉니다.
+- `docs/configuration/example_community_patch_settings_ko.toml` 782·791행과 `CHANGELOG.md`의 `함선별 순간 점프 설정` 항목에 남은 `순간 점프`: 원문 `jump` 동작을 어떻게 부를지 정한 뒤 `즉시 워프` 계열로 맞춥니다. 설정 키 `instant_warp_auto_jump`와 설정값 `jump`는 코드 식별자이므로 그대로 둡니다.

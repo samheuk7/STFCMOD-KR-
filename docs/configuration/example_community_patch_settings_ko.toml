@@ -310,7 +310,7 @@ bufffixhooks = true
 cargoformathooks = true
 chatpatches = true
 
-# 채팅에서 플레이어 칭호 표시 후크를 활성화합니다.
+# 채팅에서 플레이어 칭호 표시 패치를 활성화합니다.
 chattitledisplayhooks = true
 
 # 일일 목표에서 진영별 일괄 수령 기능을 활성화합니다.
@@ -325,19 +325,19 @@ galacticanomalytimerhooks = true
 game_version = true
 giftsbulkclaimhooks = true
 
-# 헤이븐 도움 기록 정렬 후크를 활성화합니다.
+# 헤이븐 도움 기록 정렬 패치를 활성화합니다.
 havenhistoryhooks = true
 # 동맹 게임 상점의 연구 동작, 화폐 및 표시 행을 기본 상태로 복원합니다.
 alliancegamesstorehooks = true
 
-# 헤이븐 확대/축소 후크를 활성화합니다.
+# 헤이븐 확대/축소 패치를 활성화합니다.
 havenzoomhooks = true
 hotkeyhooks = true
 
 # 화물 총량을 숫자가 올라가는 애니메이션 없이 즉시 표시합니다.
 instantcargocounterhooks = true
 
-# 스테이션 내부 확대/축소 후크를 활성화합니다.
+# 스테이션 내부 확대/축소 패치를 활성화합니다.
 interiorzoomhooks = true
 loadingscreenhooks = true
 loadingtiphooks = true
@@ -833,7 +833,7 @@ extend_chest_purchase_max = 160
 # 일일 목표를 일괄 수령할 진영을 쉼표로 구분해 입력합니다. 값이 없거나 비어 있으면 아래 기본값을 사용합니다. "none"이면 주요 진영의 일일 목표 3개를 모두 건너뜁니다. 그 밖의 일일 목표는 계속 대상이 됩니다.
 daily_bulk_claim_factions = "federation,klingon,romulan"
 
-# 세션마다 일일 목표 화면을 처음 열 때 전체 획득 토글을 켭니다.
+# 세션마다 일일 목표 화면을 처음 열 때 일괄 수령 토글을 켭니다.
 daily_bulk_claim_toggle_default_on = false
 
 # 하위 그룹: 기부

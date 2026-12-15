@@ -70,7 +70,7 @@ Escape의 닫기 및 포커스 동작은 고정되어 있습니다. `ESCAPE`도 
 | 화물 보기 전환 | `V\|MOUSE2` | `action_view` |
 | Kir'Shara 대기열 전환 | `CTRL-Q` | `toggle_queue` |
 | 대기열 비우기 | `CTRL-C` | `action_queue_clear` |
-| 순간 워프 확인 방식 전환 | `ALT-I` | `toggle_instant_warp` |
+| 즉시 워프 확인 방식 전환 | `ALT-I` | `toggle_instant_warp` |
 
 Kir'Shara 대기열을 사용하려면 유물이 필요합니다.
 다른 플레이어가 점유한 채광 노드에서 `action_view`를 누르면 점유 중인 함선의 화물이 열립니다.
