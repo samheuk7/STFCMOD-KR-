@@ -35,6 +35,17 @@ UI 배율 조절, 카메라 제어, 키보드 단축키, 화물 미리보기, �
 - 운영체제, 게임 버전, 모드 버전과 `community_patch.log`의 관련 내용을 함께 제공하세요.
 - 자주 발생하는 문제는 [설치 안내](docs/INSTALL.md#fix-installation-problems)에서 확인할 수 있습니다.
 
+## 공식 크리에이터 스포트라이트
+
+Scopely가 운영하는 [STFC Creator Spotlight](https://startrekfleetcommand.com/creator-spotlight/)에 이 모드를 만들고 함께 쓰는 커뮤니티 크리에이터들이 공식 크리에이터로 소개되어 있습니다.
+
+| 크리에이터 | 분야 | 소개 | 링크 |
+| --- | --- | --- | --- |
+| -ηєтηιν- (netniV) | 도구 | Community Mod와 설정 도구로 인터페이스 조정, 단축키 설정처럼 일상 플레이를 편하게 만드는 부분을 다룹니다. | [모드 저장소](https://github.com/netniV/stfc-mod) · [설정 도구](https://modconfig.pages.dev/) |
+| Spock's Club (LightBull) | 자료 · 도구 | 업그레이드 계획과 비용 계산, 연구 정보처럼 계정 운영에 필요한 자료와 도구를 모아 둔 프로젝트입니다. | [웹사이트](https://next.spocks.club/) |
+
+모드 자체의 개발과 배포는 원본 프로젝트에서 이루어지며, 이 저장소는 그 모드의 한국어 표시 문구와 안내를 정리합니다.
+
 ## 프로젝트 정보
 
 프로젝트는 [코드 기여](https://github.com/STFC-Mod/mod/blob/dev/CONTRIBUTING.md)와
