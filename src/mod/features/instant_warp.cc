@@ -75,7 +75,7 @@ void CoursePromptPopupViewController_AboutToShow_Hook(auto original, CoursePromp
 
 // --- System card label ---
 //
-// The system card's visit button reads 워프 or 점프 when auto-confirm would pick one. This runs on the frame tick
+// The system card's visit button reads 워프 or 즉시 워프 when auto-confirm would pick one. This runs on the frame tick
 // rather than another UI detour, and only overrides the label text: never the button's context, timer, resource
 // cost, or click handler.
 
@@ -164,7 +164,7 @@ void InstantWarpFrame()
           desired = "워프";
           break;
         case InstantWarpConfirmation::kJump:
-          desired = "점프";
+          desired = "즉시 워프";
           break;
         case InstantWarpConfirmation::kNone:
           break;
