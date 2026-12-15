@@ -43,7 +43,7 @@
 | System | 행성계 | 성계 | [지도 내비게이션](https://scopely.helpshift.com/hc/ko/19-star-trek-fleet-command/faq/3765-map-navigation/) |
 | Galaxy | 은하계 | 은하 | [지도 내비게이션](https://scopely.helpshift.com/hc/ko/19-star-trek-fleet-command/faq/3765-map-navigation/) |
 | node | 노드 | 채굴 지점 | [채굴 방법](https://scopely.helpshift.com/hc/ko/19-star-trek-fleet-command/faq/3736-mining-guide/) |
-| Instant warp | 즉시 워프 | 즉시 점프, 순간 점프 | [USS 벤전스](https://scopely.helpshift.com/hc/ko/19-star-trek-fleet-command/faq/8379-the-u-s-s-vengeance/) |
+| Instant warp | 즉시 워프 | 즉시 점프, 순간 점프, 자동 점프 | [USS 벤전스](https://scopely.helpshift.com/hc/ko/19-star-trek-fleet-command/faq/8379-the-u-s-s-vengeance/) |
 | Veil Chat | 베일 채팅 | 장막 채팅 | [베일](https://scopely.helpshift.com/hc/ko/19-star-trek-fleet-command/faq/8590-the-veil/) |
 | Territory Capture / Takeover | 영역 장악 / 점령전 | — | [영역 장악](https://scopely.helpshift.com/hc/ko/19-star-trek-fleet-command/section/1640-territory-capture/) |
 | Galactic Anomaly | 은하계 이상 현상 | — | [은하계 이상 현상](https://scopely.helpshift.com/hc/ko/19-star-trek-fleet-command/faq/8973-galactic-anomalies/) |
@@ -62,6 +62,7 @@
 `기지`는 Base(기지 공격)에만 쓰고, Station은 `스테이션`으로 씁니다.
 `Armada`는 공식 문서가 `아르마다`(오픈 아르마다)와 `함대`를 함께 씁니다. 이 문서와 설정 예제는 `함대`를 쓰고, modconfig 웹 번역은 `아르마다`를 쓰고 있어 다음 번역 때 하나로 정해야 합니다.
 `Claim All`의 공식 도움말 표기는 `전체 획득`이지만, 모드 UI에서 쓰는 `수령`에 맞춰 `일괄 수령`으로 통일했습니다.
+`Instant warp`의 원문 동작 이름은 `jump`이고 확정 표기는 `즉시 워프`입니다. 모드가 자동으로 고른 워프 동작을 행성계 경로 버튼에 미리 보여 주는 레이블은 `자동 워프`·`즉시 워프`로 적고 `자동 점프`는 쓰지 않습니다. 설정 키 `instant_warp_auto_jump`와 설정값 `"none"`/`"warp"`/`"jump"`는 코드 식별자이므로 그대로 둡니다.
 
 ## 시간 유물 명칭
 
@@ -102,6 +103,6 @@
 
 이 항목들은 잠정 번역이며 게임 클라이언트의 공식 한국어 명칭과 다를 수 있습니다.
 
-## 남은 정리 대상
+## 코드 쪽에 남은 표기
 
-- `docs/configuration/example_community_patch_settings_ko.toml` 782·791행과 `CHANGELOG.md`의 `함선별 순간 점프 설정` 항목에 남은 `순간 점프`: 원문 `jump` 동작을 어떻게 부를지 정한 뒤 `즉시 워프` 계열로 맞춥니다. 설정 키 `instant_warp_auto_jump`와 설정값 `jump`는 코드 식별자이므로 그대로 둡니다.
+한국어 문서·설정 예제·modconfig 번역은 위 표대로 정리를 마쳤습니다. 다만 `src/mod/features/instant_warp.cc`는 행성계 경로 버튼 레이블을 `워프`·`점프` 문자열로 직접 덮어쓰므로(82행 주석, 167행), 코드까지 `즉시 워프`로 바꾸려면 빌드와 릴리스가 함께 필요합니다.
