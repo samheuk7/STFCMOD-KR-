@@ -49,7 +49,7 @@ Scopely가 운영하는 [STFC Creator Spotlight](https://startrekfleetcommand.co
 ## 프로젝트 정보
 
 프로젝트는 [코드 기여](https://github.com/STFC-Mod/mod/blob/dev/CONTRIBUTING.md)와
-[후원](https://github.com/sponsors/samheuk7)을 받고 있습니다.
+후원([GitHub Sponsors](https://github.com/sponsors/samheuk7) · [Buy Me a Coffee](https://buymeacoffee.com/sanbeom))을 받고 있습니다.
 
 기록된 릴리스 내역은 [변경 기록](CHANGELOG.md)을 참고하세요.
 
