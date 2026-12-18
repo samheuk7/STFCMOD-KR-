@@ -5,8 +5,8 @@
     "locale": "ko",
     "language": "한국어",
     "baseLocale": "en",
-    "generatedAt": "2026-12-10T08:49:18.791Z",
-    "changedStrings": 70
+    "generatedAt": "2026-12-18T20:40:00.000Z",
+    "changedStrings": 95
   },
   "translations": {
     "common": {
@@ -51,6 +51,9 @@
           "instant_warp_auto_jump": {
             "label": "항상 즉시 워프",
             "description": "항상 즉시 워프할 함선 선체 이름을 쉼표로 구분하세요. 모든 함선에 적용하려면 \"*\", 사용하지 않으려면 비워 두세요."
+          },
+          "show_armada_cargo": {
+            "label": "함대 화물 표시"
           }
         },
         "audio": {
@@ -61,13 +64,16 @@
             "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다."
           },
           "alert_armada_created": {
-            "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다."
+            "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다.",
+            "label": "함대 생성 알림"
           },
           "alert_armada_battle_won": {
-            "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다."
+            "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다.",
+            "label": "함대 승리 알림"
           },
           "alert_armada_battle_lost": {
-            "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다."
+            "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다.",
+            "label": "함대 패배 알림"
           }
         },
         "patches": {
@@ -168,7 +174,40 @@
           "officersorthooks": {
             "label": "장교 정렬 패치"
           }
+        },
+        "shortcuts": {
+          "show_alliance_armada": {
+            "label": "동맹 함대 표시",
+            "description": "동맹 함대 표시"
+          },
+          "toggle_cargo_armada": {
+            "label": "함대 화물 미리보기 전환",
+            "description": "함대 화물을 기본으로 표시할지 전환합니다."
+          }
         }
+      },
+      "exportComments": {
+        "broughtToYouBy": "오늘의 설정 파일 주제: 알파벳 {{letter}}, 숫자 {{number}}"
+      }
+    },
+    "config": {
+      "bannerTypes": {
+        "ArmadaCreated": "함대 생성",
+        "ArmadaCanceled": "함대 취소",
+        "ArmadaIncomingAttack": "함대 공격 임박",
+        "ArmadaBattleWon": "함대 승리",
+        "ArmadaBattleLost": "함대 패배",
+        "FactionLevelUp": "진영 명성 상승",
+        "FactionLevelDown": "진영 명성 하락",
+        "Standard": "알림",
+        "Event": "이벤트 진행 상황",
+        "DiplomacyUpdated": "외교 관계 변경",
+        "JoinedTakeover": "영역 장악 참여",
+        "CompetitorJoinedTakeover": "경쟁 동맹 영역 장악 참여",
+        "AbandonedTerritory": "영역 포기",
+        "Achievement": "업적 달성",
+        "WarchestProgress": "전리품 상자 진행 상황",
+        "WarchestFull": "전리품 상자 가득 참"
       }
     }
   }

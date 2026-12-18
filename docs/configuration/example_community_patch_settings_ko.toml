@@ -7,7 +7,7 @@
 #  |    #***     #    #       #***         #   *   #**    #***    |
 #  |                                                              |
 #  +--------------------------------------------------------------+
-#   Generated on 2026-11-12T23:23:43.293Z
+#   생성일 2026-11-12T23:23:43.293Z
 #
 #   이 설정 파일은 https://modconfig.pages.dev에서 생성되었습니다.
 #   이 파일은 있는 그대로 제공됩니다. STFC Community Mod,
@@ -30,19 +30,19 @@
 #  <[=======================================]>
 
 [audio]
-# 선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. Toast Banner Hooks가 필요합니다.
+# 선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다.
 alert_armada_battle_lost = "none"
 
-# 선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. Toast Banner Hooks가 필요합니다.
+# 선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다.
 alert_armada_battle_won = "none"
 
-# 선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. Toast Banner Hooks가 필요합니다.
+# 선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다.
 alert_armada_created = "none"
 
-# 선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. Toast Banner Hooks가 필요합니다.
+# 선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다.
 alert_defeat = "none"
 
-# 선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. Toast Banner Hooks가 필요합니다.
+# 선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다.
 alert_victory = "none"
 
 # 억제할 오디오 이벤트 이름을 쉼표로 구분해 입력합니다. 비워 두면 모든 오디오 이벤트를 허용합니다.
@@ -97,7 +97,7 @@ dump_proto_schemas = false
 #  <[===============================================================================================]>
 
 [control]
-# 대상 또는 주소가 바뀐 뒤 Kir’Shara 대기열을 보호하고 복구합니다.
+# 대상 또는 주소가 바뀐 뒤 Kir'Shara 대기열을 보호하고 복구합니다.
 kirshara_fixes = true
 
 # 선택한 대상이 현재 화면에 보일 때만 기본 동작을 허용합니다.
@@ -115,7 +115,7 @@ hotkeys_enabled = true
 # 확장 단축키를 비활성화하려면 false로 설정하세요.
 hotkeys_extended = true
 
-# Kir’Shara 유물을 보유한 경우 대기열을 기본으로 활성화할까요?
+# Kir'Shara 유물을 보유한 경우 대기열을 기본으로 활성화할까요?
 queue_enabled = true
 
 # Scopely의 단축키를 사용하려면 true로 설정하세요.
@@ -514,7 +514,7 @@ toggle_shortcut_hints = "HOME"
 # SPACE or Mouse1
 action_primary = "SPACE|MOUSE1"
 
-# Kir’Shara가 필요합니다.
+# Kir'Shara가 필요합니다.
 action_queue = "SPACE|MOUSE1"
 
 # 기본 공격을 취소하지 않습니다.
@@ -526,7 +526,7 @@ action_secondary = "TAB|MOUSE4"
 # V or Mouse2
 action_view = "V|MOUSE2"
 
-# Kir’Shara 유물이 필요합니다.
+# Kir'Shara 유물이 필요합니다.
 toggle_queue = "CTRL-Q"
 
 # 하위 그룹: 귀환 및 수리
@@ -972,7 +972,7 @@ buildings = true
 # 헤이븐 데이터를 동기화할까요?
 haven = true
 
-# 실시간 함대 상태(채광, 도킹, 워프 등)를 동기화할까요? 사용자가 켜야 하며 기본값은 꺼짐입니다.
+# 실시간 함대 상태(채굴, 도킹, 워프 등)를 동기화할까요? 사용자가 켜야 하며 기본값은 꺼짐입니다.
 # 상태가 바뀔 때마다 전송하며, 세션마다 최근 변경 사항을 최대 300개 보관합니다.
 fleets = false
 

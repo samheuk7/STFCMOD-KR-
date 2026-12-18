@@ -1,30 +1,35 @@
-# STFC Mod Config 번역 워크숍 — 한국어 2차 수정분 (2026-12-10)
+# STFC Mod Config 번역 워크숍 — 한국어 수정분 (2026-12-10 · 2026-12-19 추가)
 
 - 대상 사이트: https://dev.modconfig.pages.dev/translate/?lang=ko
-- 기준(baseline): 2026-12-10 17:47(한국시간) 사이트에 실제 반영되어 있는 한국어 상태
-- 결과물: 이번에 새로 추가·수정된 **70건**만 담은 변경분 JSON 1개 (사이트의 `Download JSON` 형식 그대로)
-- 구성: workspace 미번역 26건 + 즉시 워프 용어 4건 + 후크→패치 40건
+- 기준(baseline): 2026-12-10 17:47(한국시간) 사이트에 실제 반영되어 있는 한국어 상태. 2026-12-19 05:30(한국시간)에 다시 확인한 사이트 상태도 같습니다(`791 strings`, `Needs translation 65`, `Changed 0`).
+- 결과물: 2차 수정분 70건 + 2026-12-19 추가·수정 25건 = **95건**을 담은 변경분 JSON 1개 (사이트의 `Download JSON` 형식 그대로)
+- 구성: workspace 미번역 26건 + 즉시 워프 용어 4건 + 후크→패치 40건 + (2026-12-19) `broughtToYouBy` 조사 수정 1건 + Armada→함대 13건 + 진영 명성 2건 + 배너·토스트 정리 9건
 
 ## 1. 요약
 
 | 항목 | 결과 |
 |---|---|
-| 사이트 전체 문자열 | **791건** (Interface 664 · Configuration 90 · Temporal artifacts 37) |
+| 사이트 전체 문자열 | **791건** (Interface 664 · Configuration 90 · Temporal artifacts 37) — 2026-12-19 재확인 |
 | 수정 전 `Needs translation` 배지 | 65건 = workspace 미번역 26건 + 단축키 표기·고유명사 39건 |
-| 이번 수정 | **70건** |
+| 이번 수정 | **95건** (2차 70건 + 2026-12-19 추가 25건) |
 | ├ `common:workspace.*` 미번역 채우기 | 26건 |
 | ├ 즉시 워프 용어 통일(점프→워프) | 4건 |
-| └ 후크→패치 용어 통일 | 40건 |
-| JSON `changedStrings` | 70 |
+| ├ 후크→패치 용어 통일 | 40건 |
+| ├ (2026-12-19) `exportComments.broughtToYouBy` 조사 오류 해소 | 1건 |
+| ├ (2026-12-19) Armada→함대 통일 | 13건 |
+| ├ (2026-12-19) 진영 명성 통일 | 2건 |
+| └ (2026-12-19) 배너·토스트 표기 일치 | 9건 |
+| JSON `changedStrings` | 95 (`common` 79 + `config` 16) |
 | 그 외 영문 잔여 | **0건** (한글 없는 39건은 모두 단축키 표기·변수·고유명사로 원문 유지 대상) |
 | 변수(`{{...}}`) 누락·훼손 | **0건** |
 | JSON 문법 오류 | **0건** |
 
-## 2. 기준 상태 확인 (2026-12-10)
+## 2. 기준 상태 확인 (2026-12-10, 2026-12-19 재확인)
 
 - 사이트 상단 카운터가 `791 strings`, `Needs translation 65`, `Changed 0`인 상태를 기준으로 삼았습니다.
 - 1차(2026-12-09) 수정분은 이미 사이트에 반영되어 있습니다. 예: `dropdownOptionDescriptions.fleetLabelDetail.compact` = `항상 간략한 함대 레이블 표시`, `fields.graphics.zoom.description` = `행성계 화면의 최대 확대/축소 거리입니다…`, `dropdownOptionDescriptions.fleetLabelDetail.threshold` = `설정한 확대/축소 임계값에서…`, `exportComments.broughtToYouBy` = `…알파벳 {{letter}}과 숫자 {{number}}를 주제로 만들어졌습니다`, `fields.audio.alert_victory.description` = `선택적 알림음입니다. none으로 설정하면…`.
 - 그래서 이번 JSON에는 1차 수정분을 다시 담지 않고, 오늘 사이트 값과 다른 항목만 담았습니다.
+- 2026-12-19 05:30(한국시간) 재확인: 사이트는 여전히 `791 strings`, `Needs translation 65`, `Changed 0`이고, 2차 70건(아래 4~6절)은 아직 반영되지 않았습니다(`dropdownOptions.jump` = `점프`, `fields.audio.alert_victory.description` = `…토스트 배너 후크가 필요합니다` 그대로). 그래서 70건을 그대로 유지하고, 오늘 확인한 차이 25건을 더해 95건으로 늘렸습니다.
 
 ## 3. JSON 형식 (사이트 출력 실측)
 
@@ -155,7 +160,79 @@
 - 별도 표기 `훅`은 0건이라 함께 손볼 항목이 없었습니다.
 - `fields.audio.disabled_events`처럼 오디오 이벤트 이름(영문 식별자)을 그대로 받는 항목은 이번 변경 대상이 아니며 그대로 두었습니다.
 
-## 7. 그 외 영문 잔여 점검 (791건 전수)
+## 7. 2026-12-19 추가 수정 25건
+
+2026-12-19 05:30(한국시간) 사이트의 한국어 데이터를 페이지에서 바로 읽어 키 구조와 현재 값을 대조했습니다. 기존 70건에 아래 25건을 더했습니다.
+
+### 7.1 `exportComments.broughtToYouBy` 조사 오류 1건
+
+1차 수정분으로 사이트에 들어간 문장은 값에 따라 조사가 틀립니다(숫자 1 → `1를`, 0·3·6·7·8 → `를`, 모음으로 끝나는 알파벳 A·B·C 등 → `A과`). 조사가 붙지 않는 문장으로 바꿉니다.
+
+| # | 키 | 원문 | 현재(사이트) | 새 번역 |
+|---|---|---|---|---|
+| 1 | `common:exportComments.broughtToYouBy` | Today's configuration file is brought to you by the letter {{letter}} and the number {{number}} | 오늘의 설정 파일은 알파벳 {{letter}}과 숫자 {{number}}를 주제로 만들어졌습니다 | **오늘의 설정 파일 주제: 알파벳 {{letter}}, 숫자 {{number}}** |
+
+- 변수 `{{letter}}`, `{{number}}` 두 개를 원문과 같은 순서·이름으로 유지합니다.
+
+### 7.2 Armada → `함대` 통일 13건
+
+2026-12-19 결정: Armada는 `함대`로 씁니다(Scopely 한국어 도움말 Armadas 섹션 글 12건 중 11건이 `함대`, 상위 분류도 `동맹 & 함대`). 게임 모드 고유 이름 `오픈 아르마다`만 `아르마다`를 둡니다.
+
+| # | 키 | 원문 | 현재(사이트) | 새 번역 | 비고 |
+|---|---|---|---|---|---|
+| 1 | `common:fields.audio.alert_armada_created.label` | Armada Created Alert | 아르마다 생성 알림 | **함대 생성 알림** | 기존 JSON의 같은 항목 `description`에 `label` 추가 |
+| 2 | `common:fields.audio.alert_armada_battle_won.label` | Armada Victory Alert | 아르마다 승리 알림 | **함대 승리 알림** | 위와 같음 |
+| 3 | `common:fields.audio.alert_armada_battle_lost.label` | Armada Defeat Alert | 아르마다 패배 알림 | **함대 패배 알림** | 위와 같음 |
+| 4 | `common:fields.shortcuts.show_alliance_armada.label` | Show Alliance Armada | 동맹 아르마다 표시 | **동맹 함대 표시** | |
+| 5 | `common:fields.shortcuts.show_alliance_armada.description` | Show Alliance Armada | 동맹 아르마다 표시 | **동맹 함대 표시** | |
+| 6 | `common:fields.shortcuts.toggle_cargo_armada.label` | Toggle Armada cargo preview | 아르마다 화물 미리보기 전환 | **함대 화물 미리보기 전환** | |
+| 7 | `common:fields.shortcuts.toggle_cargo_armada.description` | Whether to show armada cargo by default | 아르마다 화물을 기본으로 표시할지 전환합니다. | **함대 화물을 기본으로 표시할지 전환합니다.** | |
+| 8 | `common:fields.ui.show_armada_cargo.label` | Show Armada Cargo | 아르마다 화물 표시 | **함대 화물 표시** | |
+| 9 | `config:bannerTypes.ArmadaCreated` | Armada Created | 아르마다 생성 | **함대 생성** | |
+| 10 | `config:bannerTypes.ArmadaCanceled` | Armada Canceled | 아르마다 취소 | **함대 취소** | |
+| 11 | `config:bannerTypes.ArmadaIncomingAttack` | Incoming Armada Attack | 아르마다 공격 임박 | **함대 공격 임박** | 알림 제목도 맞춤(7.4) |
+| 12 | `config:bannerTypes.ArmadaBattleWon` | Armada Battle Won | 아르마다 전투 승리 | **함대 승리** | `FleetBattle`(`함대 전투`)과 구분 |
+| 13 | `config:bannerTypes.ArmadaBattleLost` | Armada Battle Lost | 아르마다 전투 패배 | **함대 패배** | |
+
+### 7.3 진영 `명성` 통일 2건
+
+2026-12-19 결정: 진영 레벨·평판 표기는 `명성`으로 통일합니다. 공식 도움말 `명성 기준점`이 모든 문장에서 `명성`을 쓰고 `평판`·`레벨`은 쓰지 않습니다. 원문 `Faction Level Up`/`Faction Level Down`을 옮긴 사이트 2건과 저장소 `src/mod/features/toasts.cc` 36·37행을 함께 맞췄습니다.
+
+| # | 키 | 원문 | 현재(사이트) | 새 번역 |
+|---|---|---|---|---|
+| 1 | `config:bannerTypes.FactionLevelUp` | Faction Level Up | 진영 레벨 상승 | **진영 명성 상승** |
+| 2 | `config:bannerTypes.FactionLevelDown` | Faction Level Down | 진영 레벨 하락 | **진영 명성 하락** |
+
+### 7.4 배너·토스트 표기 일치 9건
+
+설정 사이트의 `bannerTypes` 39건과 `src/mod/features/toasts.cc`의 알림 제목(`kTitles`)을 전수 대조했습니다. 사용자가 실제로 보는 알림 제목에 설정 사이트의 배너 이름을 맞추고, 원문에 더 충실한 사이트 표기는 알림 제목 쪽을 고쳤습니다. 39건 전체 표는 [`docs/TERMINOLOGY.md`](../TERMINOLOGY.md)의 "배너·토스트 이벤트 분류"에 있습니다.
+
+| # | 키 | 원문 | 현재(사이트) | 새 번역 | 알림 제목(`toasts.cc`) |
+|---|---|---|---|---|---|
+| 1 | `config:bannerTypes.Standard` | Standard | 표준 | **알림** | 알림 |
+| 2 | `config:bannerTypes.Event` | Event | 이벤트 | **이벤트 진행 상황** | 이벤트 진행 상황 (`Tournament`) |
+| 3 | `config:bannerTypes.DiplomacyUpdated` | Diplomacy Updated | 외교 갱신 | **외교 관계 변경** | 외교 관계 변경 |
+| 4 | `config:bannerTypes.JoinedTakeover` | Joined Takeover | 점령전 참가 | **영역 장악 참여** | 영역 장악 참여 |
+| 5 | `config:bannerTypes.CompetitorJoinedTakeover` | Competitor Joined Takeover | 경쟁자 점령전 참가 | **경쟁 동맹 영역 장악 참여** | 경쟁 동맹 영역 장악 참여 |
+| 6 | `config:bannerTypes.AbandonedTerritory` | Abandoned Territory | 영토 포기 | **영역 포기** | 영역 포기 |
+| 7 | `config:bannerTypes.Achievement` | Achievement | 업적 | **업적 달성** | 업적 달성 |
+| 8 | `config:bannerTypes.WarchestProgress` | Warchest Progress | 전쟁 상자 진행 상황 | **전리품 상자 진행 상황** | 전리품 상자 진행 상황 |
+| 9 | `config:bannerTypes.WarchestFull` | Warchest Full | 전쟁 상자 가득 참 | **전리품 상자 가득 참** | 전리품 상자 가득 참 |
+
+- `IncomingAttackFaction`·`ArmadaIncomingAttack`은 사이트의 `진영 공격 임박`·`함대 공격 임박`을 기준으로 삼고, 알림 제목(`진영 공격받는 중!`, `함대 공격받는 중!`)을 고쳤습니다.
+- `ArenaTimeLeft`(`아레나 남은 시간`), `ChainedEventScored`(`연속 이벤트 득점`), `SurgeWarmUpEnded`(`서지 준비 종료`), `SurgeHostileGroupDefeated`(`서지 적 그룹 격파`), `SurgeTimeLeft`(`서지 남은 시간`)도 사이트 표기에 맞춰 알림 제목을 고쳤습니다.
+- 전투 결과 4종(`Victory`, `ArmadaBattleWon`, `TakeoverVictory`, `AssaultVictory`)은 알림 제목에만 느낌표(`!`)가 붙고 배너 이름에는 붙이지 않습니다.
+- 대조 결과 39건 중 35건이 글자까지 같고, 4건만 느낌표 하나 차이입니다.
+
+### 7.5 저장소 동반 수정 (같은 커밋)
+
+- `src/mod/features/toasts.cc`: 36·37행 `진영 평판 상승/하락` → `진영 명성 상승/하락`, 7.4의 알림 제목 7건.
+- `docs/TERMINOLOGY.md`: Armada `함대` 결정과 `오픈 아르마다` 예외, Reputation `명성` 추가, `Kir'Shara` 고유 이름 표기, 배너·토스트 이벤트 분류 39건 표 추가.
+- `docs/FEATURES.md` 101행, `docs/KEYMAPPING.md` 76·77행, `docs/configuration/example_community_patch_settings_ko.toml` 975행: `채광` → `채굴`(공식 도움말 "채굴 방법").
+- `docs/configuration/example_community_patch_settings_ko.toml`: 10행 `Generated on` → `생성일`, 33·36·39·42·45행 `Toast Banner Hooks가 필요합니다` → `토스트 배너 패치가 필요합니다`, `Kir’Shara`(둥근 아포스트로피) 4건 → `Kir'Shara`(곧은 아포스트로피). 1,089행·설정 키 286개·BOM 없음·LF 줄바꿈 유지.
+- `Kir'Shara` 공식 한국어 표기는 확인하지 못했습니다(스코플리 한국어 도움말 문서 `Kir'shara artifact`의 제목·본문이 영문). 그래서 저장소 문서·설정 예제는 원문 표기 `Kir'Shara`로 통일하고, 사이트의 `키르샤라` 6건은 다음 제출 때 맞출 후보로 남겼습니다.
+
+## 8. 그 외 영문 잔여 점검 (791건 전수)
 
 | 점검 | 결과 |
 |---|---|
@@ -164,20 +241,23 @@
 | 그 밖에 영문이 남은 항목 | 없음 (나머지는 게임 용어·설정값 키워드: `UI`, `HUD`, `true`/`false`, `none`/`warp`/`jump`, `ms`, `Escape`, `TOML`, `URL`, `Scopely`, `GitHub` 등 의도적으로 남기는 표기) |
 | 미번역 배지 변화 | 65 → 39 (workspace 26건이 채워지면 남는 39건은 위 단축키·고유명사) |
 
-## 8. 검증 결과
+## 9. 검증 결과
 
 | 검증 항목 | 결과 |
 |---|---|
 | JSON 문법(`json` 파싱) | 통과 — 오류 0건 |
-| 변경 건수 | 70건 (`_meta.changedStrings` = 70, 실제 잎 노드 70개) |
+| 변경 건수 | 95건 (`_meta.changedStrings` = 95, 실제 잎 노드 95개: `common` 79 + `config` 16) |
 | 키 중복 | 0건 |
-| `{{...}}` 변수 | 수정 70건 모두 원문과 동일 — 누락·훼손 0건 (변수 포함 항목: `workspace.searchResults`, `workspace.noResults`, `workspace.savedToFile`) |
+| 95개 키 실재·현재 값 대조 | 2026-12-19 사이트 한국어 데이터에 95개 키 모두 존재, 현재 값과 다른 값임 — 불일치 0건 |
+| `{{...}}` 변수 | 수정 95건 모두 원문과 동일 — 누락·훼손 0건 (변수 포함 항목: `workspace.searchResults`, `workspace.noResults`, `workspace.savedToFile`, `exportComments.broughtToYouBy`) |
 | 원문 따옴표 `“ ”` | 유지 |
-| 용어 잔여 | 수정 후 `후크` 0건, `점프` 0건 (설정값 키워드 `jump`는 유지) |
+| 용어 잔여 | 수정 후 `후크` 0건, `점프` 0건, `아르마다` 0건, `평판` 0건 (설정값 키워드 `jump`는 유지) |
 | 빈 번역·원문과 같은 값 | 0건 |
 | 내부 경로·도구 이름 언급 | 0건 |
 
-## 9. 다음 단계
+## 10. 다음 단계
 
-- 이 파일(`modconfig-ko-fixes.json`)은 사이트가 내려주는 형식과 같습니다. 사이트에 항목별로 입력해 `Download JSON`을 받거나, 이 파일을 그대로 번역 담당자에게 전달하면 됩니다.
-- 이번 2차 변경분은 이 폴더의 `modconfig-ko-fixes.json`에 보관되어 있고, 1차(2026-12-09) 수정분은 [`archive-2026-12-09/`](archive-2026-12-09/) 폴더에 있습니다.
+- 이 파일(`modconfig-ko-fixes.json`)은 사이트가 내려주는 형식과 같습니다. 사이트에 항목별로 입력해 `Download JSON`을 받거나, 이 파일을 그대로 번역 담당자(한국어 Discord 채널, `netniV`)에게 전달하면 됩니다. 이 저장소 작업에서는 외부로 전송하지 않았습니다.
+- 사이트에 95건이 반영되면 사이트에서 "내보내는 주석에 번역 사용"을 켜고 한국어 설정 예제 TOML을 다시 생성해 `example_community_patch_settings_ko.toml`을 교체합니다(머리말 11~19행 등 오래된 문구가 함께 새로워집니다).
+- 다음 제출 후보: 사이트의 `키르샤라` 6건 → `Kir'Shara`(7.5 참고), 2026-11-12 생성 TOML과 사이트 문구 차이(`fields.graphics.default_system_zoom`, `fields.graphics.keyboard_zoom_speed` 등, 재생성으로 해결).
+- 이번 95건은 이 폴더의 `modconfig-ko-fixes.json`에 보관되어 있고, 1차(2026-12-09) 수정분은 [`archive-2026-12-09/`](archive-2026-12-09/) 폴더에 있습니다.
