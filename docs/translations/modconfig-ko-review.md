@@ -306,7 +306,7 @@
 - 41번 `src/launcher/macos/UpdaterFileOperations.swift`: 오래된 게임 파일 삭제 로그 문장 정리.
 - 27번 `src/mod/features/anomaly_timer.cc`: 타이머 0 채움 제거(`1시간 5분 9초`).
 - 5·7·21번 `CHANGELOG.md`, 7·24번 `docs/KEYMAPPING.md`, 16·36·37·38번 `docs/FEATURES.md`, 17번 `docs/RELEASING.md`, 19·20·42번 `README.md`, 21번 `.github/ISSUE_TEMPLATE/bug_report.md`, 43번 `docs/WINDOWS_DLL_PROVENANCE.md`, 44번 `CONTRIBUTING.md`, 39번 `docs/TERMINOLOGY.md`(+ `Mirror space` = `미러 공간` 용어 추가).
-- 26번 `최댓값` 맞춤법(TOML·FEATURES) — 사이트는 이미 `최댓값`을 쓰고 있어 JSON에 넣지 않았습니다. 6번 `엑소콤프` — 사이트는 이미 `엑소콤프로 이동`이라 문장만 TOML과 맞췄습니다.
+- 26번 `최댓값` 맞춤법(TOML·FEATURES) — 사이트는 이미 `최댓값`을 쓰고 있어 JSON에 넣지 않았습니다. 6번 `엑소콤프` — 사이트 현재 값 `엑소콤프로 이동`은 용어가 이미 맞지만, TOML과 문장을 맞춰 description을 `엑소콤프 화면으로 이동합니다.`로 함께 바꿨습니다(8.2의 2번).
 
 ### 8.4 같은 커밋의 저장소 반영 파일
 
