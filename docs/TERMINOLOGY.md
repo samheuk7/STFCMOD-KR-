@@ -23,9 +23,11 @@
 | Fleet label | 레이블 | 이름표 |
 | Bookmarks / Lookup | 북마크 / 조회 | 즐겨찾기 / 검색 화면 |
 | Patches (Hooks) | 패치 | 후크 |
+| Mirror space | 미러 공간 | 미러 우주, 미러 우주선 |
 
 값이 거리나 배율일 때는 `최대 확대/축소 거리`, `확대/축소 배율`, `F1 확대/축소 프리셋`처럼 뒤에 붙여 씁니다.
 조사가 붙는 자리는 받침에 맞춰 다듬습니다(`패치가`, `베일 채팅이`, `레이블이`). 개발 문서에서 코드의 후킹을 설명할 때는 `후크`를 그대로 씁니다.
+`Mirror space`는 공식 한국어 표기가 확인되지 않아 이 저장소에서 `미러 공간`으로 정하고, `미러 우주`·`미러 우주선`은 쓰지 않습니다(2026-12-19 결정).
 
 ## 게임 용어
 
@@ -138,8 +140,8 @@
 | `AssaultDefeat` | Assault Defeat | 습격 패배 | 습격 패배 | 일치 |
 | `ChallengeComplete` | Challenge Complete | 도전 완료 | 도전 완료 | 일치 |
 | `ChallengeFailed` | Challenge Failed | 도전 실패 | 도전 실패 | 일치 |
-| `StrikeHit` | Strike Hit | 타격 성공 | 타격 성공 | 일치 |
-| `StrikeDefeat` | Strike Defeat | 타격 패배 | 타격 패배 | 일치 |
+| `StrikeHit` | Strike Hit | 공격 성공 | 공격 성공 | 일치 |
+| `StrikeDefeat` | Strike Defeat | 공격 실패 | 공격 실패 | 일치 |
 | `WarchestProgress` | Warchest Progress | 전리품 상자 진행 상황 | 전리품 상자 진행 상황 | 일치 |
 | `WarchestFull` | Warchest Full | 전리품 상자 가득 참 | 전리품 상자 가득 참 | 일치 |
 | `PartialVictory` | Partial Victory | 부분 승리 | 부분 승리 | 일치 |
@@ -151,6 +153,7 @@
 | `SurgeTimeLeft` | Surge Time Left | 서지 남은 시간 | 서지 남은 시간 | 일치 |
 
 2026-12-19 대조 결과 39건 중 35건이 글자까지 같고, 4건(느낌표를 뺀 전투 결과)만 배너 이름과 알림 제목이 느낌표 하나만 다릅니다.
+이어 2026-12-19에는 사용자 결정에 따라 `StrikeHit`·`StrikeDefeat`의 `타격 성공`·`타격 패배`를 `공격 성공`·`공격 실패`로 통일했습니다. `src/mod/features/toasts.cc`와 설정 사이트의 `bannerTypes`를 같은 표기로 맞춥니다.
 
 ## 공식 표기가 확인되지 않은 이벤트 분류
 

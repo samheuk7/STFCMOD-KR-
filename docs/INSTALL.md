@@ -43,7 +43,7 @@ C:\Games\Star Trek Fleet Command\Star Trek Fleet Command\default\game
 1. `stfc-community-mod-installer.dmg`를 다운로드합니다.
 2. DMG를 열고 **STFC Community Mod**를 **Applications**로 드래그합니다.
 3. **STFC Community Mod**를 엽니다. macOS가 앱 실행을 차단하면 **시스템 설정 > 개인정보 보호 및 보안 > 그래도 열기**를 선택합니다.
-4. 이 런처에서 게임을 실행합니다. 메시지가 나타나면 모드에 필요한 권한을 추가하기 위해 게임의 서명을 다시 하도록 허용합니다.
+4. 이 런처에서 게임을 실행합니다. 메시지가 나타나면 모드에 필요한 권한을 추가하기 위해 게임에 다시 서명하도록 허용합니다.
 5. 기본값을 변경하려면 [설정 변경](#change-settings)을 참고하세요.
 
 게임을 실행할 때마다 Community Mod 런처를 사용하세요. 공식 런처에서 게임을 시작하면 모드가 로드되지 않습니다.

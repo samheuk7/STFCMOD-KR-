@@ -63,8 +63,8 @@ constexpr std::pair<ToastState, const char*> kTitles[] = {
     {ToastState::AssaultDefeat, "습격 패배"},
     {ToastState::ChallengeComplete, "도전 완료"},
     {ToastState::ChallengeFailed, "도전 실패"},
-    {ToastState::StrikeHit, "타격 성공"},
-    {ToastState::StrikeDefeat, "타격 패배"},
+    {ToastState::StrikeHit, "공격 성공"},
+    {ToastState::StrikeDefeat, "공격 실패"},
     {ToastState::WarchestProgress, "전리품 상자 진행 상황"},
     {ToastState::WarchestFull, "전리품 상자 가득 참"},
     {ToastState::PartialVictory, "부분 승리"},
@@ -197,14 +197,16 @@ std::string ArmadaCreatedBody(ArmadaCreatedData* data)
   auto       target_name = target ? il2cpp::ToUtf8(target->name()) : std::string{};
   if (target_name.empty() && target)
     target_name = EnemyName(target->locaId());
-  if (owner_name.empty())
-    owner_name  = "동맹원";
   if (target_name.empty() || target_name == "Unknown")
     target_name = "함대 공격 대상";
 
+  const auto level = attack ? attack->TargetLevel() : 0;
+  if (owner_name.empty()) {
+    const auto member = tag.empty() ? std::string("동맹원") : fmt::format("[{}] 동맹원", tag);
+    return fmt::format("{}이 함대를 생성했습니다!\nLv.{:03} {}", member, level, target_name);
+  }
   const auto owner_label = tag.empty() ? owner_name : fmt::format("[{}] {}", tag, owner_name);
-  const auto level       = attack ? attack->TargetLevel() : 0;
-  return fmt::format("{}님이 함대를 시작했습니다!\n레벨 {:03} {}", owner_label, level, target_name);
+  return fmt::format("{}님이 함대를 생성했습니다!\nLv.{:03} {}", owner_label, level, target_name);
 }
 
 // The string form of each element: strings as they are, everything else through its ToString override.

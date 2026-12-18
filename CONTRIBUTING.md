@@ -127,7 +127,7 @@ VS Code에서는 작업공간 권장 Zig 및 clangd 확장을 설치하세요. �
 | 명령 | 검사 범위 |
 | --- | --- |
 | `zig build test-il2cpp` | 형식화된 바인딩, 키보드 스냅샷, GC 핸들, Unity 인스턴스 추적 |
-| `zig build test-mod` | 설정 파싱 및 다시 불러오기, 단축키, 텍스트 도우미, 영어 설정 예제, 액션 큐 처리 |
+| `zig build test-mod` | 설정 파싱 및 다시 불러오기, 단축키, 텍스트 도우미, 영어 설정 예제, 동작 대기열 처리 |
 | `zig build test-sync` | 와이어 픽스처, 재시도, 제거, 대상 변경, 세션 격리, 동시 업데이트 |
 | `zig build test-spud` | x64 트램펄린 재배치 및 호출 전 RIP 상대 명령어 처리 |
 | `zig build test-launcher` | Linux 또는 macOS의 실제 rsync 차분 처리, 손상된 패치, 누락 입력, 출력 오류 및 macOS의 7z 압축 해제 픽스처 |

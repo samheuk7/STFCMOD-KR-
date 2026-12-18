@@ -177,9 +177,8 @@ void AnomalyTimerFrame()
   const auto seconds = ticks / 10'000'000 + (ticks % 10'000'000 != 0);
   if (seconds != anomaly_shown_seconds) {
     anomaly_shown_seconds = seconds;
-    label->SetText(seconds >= 3600 ? fmt::format("{}시간 {:02}분 {:02}초", seconds / 3600, seconds / 60 % 60,
-                                                  seconds % 60)
-                                   : fmt::format("{:02}분 {:02}초", seconds / 60, seconds % 60));
+    label->SetText(seconds >= 3600 ? fmt::format("{}시간 {}분 {}초", seconds / 3600, seconds / 60 % 60, seconds % 60)
+                                   : fmt::format("{}분 {}초", seconds / 60, seconds % 60));
   }
   if (auto* panel = label->ParentObject())
     panel->SetActive(true);

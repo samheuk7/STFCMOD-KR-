@@ -13,7 +13,7 @@ assignees: ''
 - [ ] 같은 문제에 대한 기존 이슈를 확인했습니다.
 - [ ] [설치 및 문제 해결 안내](https://github.com/samheuk7/STFCMOD-KR-/blob/main/docs/INSTALL.md#fix-installation-problems)를 읽었습니다.
 - [ ] 특히 게임 업데이트 후 최신 릴리스와 긴급 수정 버전을 확인했습니다.
-- [ ] `community_patch.log`에서 시작, 설정 또는 후크 오류를 확인했습니다.
+- [ ] `community_patch.log`에서 시작, 설정 또는 패치 오류를 확인했습니다.
 - [ ] 설정 문제라면 설정 예제와 섹션, 철자, 값 형식을 비교하고 `community_patch_runtime.vars`도 확인했습니다.
 - [ ] `[patches]` 설정을 변경한 뒤 게임을 완전히 재시작했습니다.
 
@@ -34,7 +34,7 @@ assignees: ''
 - 모드 버전: <!-- 개발 빌드라면 커밋 해시를 포함하세요. -->
 - 모드 다운로드/빌드 출처: <!-- 릴리스 링크, 베타 또는 로컬 빌드 -->
 - macOS에서 사용한 Community Mod 런처 버전:
-- 해당하는 경우 Wine/CrossOver/Proton 버전 및 실행기:
+- 해당하는 경우 Wine/CrossOver/Proton 버전 및 런처:
 
 ## 문제 내용
 

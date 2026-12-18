@@ -210,11 +210,11 @@ struct LoadingTip {
 };
 
 constexpr LoadingTip kTipTexts[] = {
-    {"설정 파일에서 확대/축소 프리셋, 단축키, UI 크기를 플레이 방식에 맞게 조정할 수 있습니다.",
+    {"설정 파일에서 확대/축소 프리셋, 단축키, UI 배율을 플레이 방식에 맞게 조정할 수 있습니다.",
      15},
-    {"커뮤니티 모드는 사용자 지정 로딩 화면, 전환 배경, 테두리 없는 전체 화면 모드를 지원합니다.",
+    {"Community Mod는 사용자 지정 로딩 화면, 전환 배경, 테두리 없는 전체 화면 모드를 지원합니다.",
      10},
-    {"F11을 누르면 게임을 재시작하거나 세션을 종료하지 않고 테두리 없는 전체 화면과 창 모드 사이를 전환할 수 있습니다.",
+    {"Windows에서는 창 크기를 자유롭게 조절할 수 있습니다(설정 파일에서 끌 수 있습니다).",
      15},
     {"https://stfc.pro에서 스타트렉 플릿 커맨드 236,000명 이상의 플레이어와 114개 서버의 순위 및 통계를 확인하세요.",
      50},
@@ -230,8 +230,8 @@ struct TipPicker {
   const char* Next()
   {
     if (std::exchange(first_screen, false))
-      return "스타트렉 플릿 커맨드에 오신 것을 환영합니다! Community Mod v" VER_FILE_VERSION_STR VERSION_PATCH_STR
-             "가 함께합니다!";
+      return "스타트렉 플릿 커맨드에 오신 것을 환영합니다! (Community Mod v" VER_FILE_VERSION_STR VERSION_PATCH_STR
+             ")";
     if (std::bernoulli_distribution(0.5)(random))
       return nullptr;
 

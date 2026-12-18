@@ -38,7 +38,7 @@ Escape의 닫기 및 포커스 동작은 고정되어 있습니다. `ESCAPE`도 
 ## 기본 조작
 
 다음은 모드 단축키입니다. `[control].use_scopely_hotkeys = true`로 설정하면 게임의 기본 조작을 사용합니다.
-대부분의 동작은 텍스트 입력란에 입력하는 동안 대기합니다.
+텍스트 입력란에 입력하는 동안에는 대부분의 단축키가 작동하지 않습니다.
 
 ### 카메라 및 배율
 
@@ -97,7 +97,7 @@ Kir'Shara 대기열을 사용하려면 유물이 필요합니다.
 | 원정 팀, 선물 | `T`, `/` | `show_awayteam`, `show_gifts` |
 | 유물 갤러리, 함대 사령관 | `SHIFT-I`, `O` | `show_artifacts`, `show_commander` |
 | 일일 목표, 진행 중인 미션 | `Z`, `M` | `show_daily`, `show_missions` |
-| 이벤트, 엑소컴프 | `SHIFT-E`, `X` | `show_events`, `show_exocomp` |
+| 이벤트, 엑소콤프 | `SHIFT-E`, `X` | `show_events`, `show_exocomp` |
 | 진영, 인벤토리 | `F`, `I` | `show_factions`, `show_inventory` |
 | 연구, 고철 처리장 | `U`, `Y` | `show_research`, `show_scrapyard` |
 | 정제소, Q의 재판 | `SHIFT-F`, `SHIFT-Q` | `show_refinery`, `show_qtrials` |
@@ -109,7 +109,7 @@ Kir'Shara 대기열을 사용하려면 유물이 필요합니다.
 | 검색창 포커스 | `CTRL-F` | `focus_search` |
 | 단축키 힌트 전환 | `HOME` | `toggle_shortcut_hints` |
 
-휴전 방어막 단축키는 선택 팝업을 엽니다. 방패는 직접 선택해야 합니다.
+휴전 방어막 단축키는 선택 팝업만 엽니다. 사용할 방어막은 직접 고르세요.
 함선 교체, 장교 교체, 장교 프리셋 단축키는 화면이 열릴 때 목적지 버튼을 기다립니다.
 새 화면 단축키를 누르면 대기 중인 요청이 교체됩니다. 모드 단축키를 비활성화하거나 게임 기본 단축키를 선택하면 요청이 취소됩니다.
 

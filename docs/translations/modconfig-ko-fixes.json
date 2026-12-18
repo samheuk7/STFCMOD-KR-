@@ -5,8 +5,8 @@
     "locale": "ko",
     "language": "한국어",
     "baseLocale": "en",
-    "generatedAt": "2026-12-18T20:40:00.000Z",
-    "changedStrings": 95
+    "generatedAt": "2026-12-18T21:15:00.000Z",
+    "changedStrings": 128
   },
   "translations": {
     "common": {
@@ -24,18 +24,18 @@
         "invalidToml": "TOML이 올바르지 않습니다. 설정을 확인한 뒤 다시 시도하세요. 설정은 변경되지 않았습니다.",
         "readError": "파일을 읽을 수 없습니다. 다시 시도하세요.",
         "discard": "저장하지 않은 변경 사항을 버리고 이 설정을 불러올까요?",
-        "sentToLauncher": "설정을 저장하기 위해 런처로 보냈습니다.",
+        "sentToLauncher": "설정을 런처로 보냈습니다. 런처가 파일에 저장합니다.",
         "close": "닫기",
         "applyToml": "이 TOML 불러오기",
         "refreshToml": "설정에서 새로 고침",
         "search": "설정 검색…",
         "categories": "설정 분류",
-        "searchResults": "“{{query}}”와 일치하는 설정",
-        "noResults": "“{{query}}”와 일치하는 설정이 없습니다.",
+        "searchResults": "“{{query}}” 검색 결과",
+        "noResults": "“{{query}}”에 맞는 설정이 없습니다.",
         "saved": "저장됨",
         "savedToFile": "{{fileName}}에 저장했습니다.",
         "directSave": "저장하면 이 파일이 바로 업데이트됩니다.",
-        "downloadSave": "저장하면 사본을 다운로드합니다. 파일 접근으로 불러오면 지원되는 환경에서 바로 저장할 수 있습니다.",
+        "downloadSave": "저장하면 사본이 다운로드됩니다. 지원되는 브라우저에서 파일 접근 권한으로 불러오면 원본 파일에 바로 저장할 수 있습니다.",
         "writeError": "파일을 저장할 수 없습니다. 브라우저의 파일 권한을 확인한 뒤 다시 시도하세요. 편집 내용은 그대로 남아 있습니다."
       },
       "dropdownOptions": {
@@ -54,25 +54,34 @@
           },
           "show_armada_cargo": {
             "label": "함대 화물 표시"
+          },
+          "double_click_to_assign_ship": {
+            "description": "함대 관리 도크에서 함선을 두 번 클릭하면 배정 버튼을 누르지 않아도 바로 배정됩니다."
+          },
+          "instant_cargo_counter": {
+            "description": "화물 사용량과 용량을 숫자가 올라가는 애니메이션 없이 바로 표시합니다. 변경 후 재시작하세요. Windows 클라이언트 263에서만 적용되며 다른 빌드는 기본 동작을 유지합니다."
+          },
+          "notify_banner_types": {
+            "description": "알림을 보낼 배너 유형을 쉼표로 구분해 지정합니다."
           }
         },
         "audio": {
           "alert_victory": {
-            "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다."
+            "description": "알림음을 지정합니다(선택 사항). none이면 알림음이 울리지 않습니다. 토스트 배너 패치가 필요합니다."
           },
           "alert_defeat": {
-            "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다."
+            "description": "알림음을 지정합니다(선택 사항). none이면 알림음이 울리지 않습니다. 토스트 배너 패치가 필요합니다."
           },
           "alert_armada_created": {
-            "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다.",
+            "description": "알림음을 지정합니다(선택 사항). none이면 알림음이 울리지 않습니다. 토스트 배너 패치가 필요합니다.",
             "label": "함대 생성 알림"
           },
           "alert_armada_battle_won": {
-            "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다.",
+            "description": "알림음을 지정합니다(선택 사항). none이면 알림음이 울리지 않습니다. 토스트 배너 패치가 필요합니다.",
             "label": "함대 승리 알림"
           },
           "alert_armada_battle_lost": {
-            "description": "선택적 알림음입니다. none으로 설정하면 알림이 비활성화됩니다. 토스트 배너 패치가 필요합니다.",
+            "description": "알림음을 지정합니다(선택 사항). none이면 알림음이 울리지 않습니다. 토스트 배너 패치가 필요합니다.",
             "label": "함대 패배 알림"
           }
         },
@@ -96,7 +105,8 @@
             "label": "대기열 주소 보호 패치"
           },
           "thinqueueprotectionhooks": {
-            "label": "대기열 부족 보호 패치"
+            "label": "대기열 부족 보호 패치",
+            "description": "동작 대기열이 바닥나지 않도록 보호합니다."
           },
           "havenhistoryhooks": {
             "label": "헤이븐 기록 패치",
@@ -183,6 +193,90 @@
           "toggle_cargo_armada": {
             "label": "함대 화물 미리보기 전환",
             "description": "함대 화물을 기본으로 표시할지 전환합니다."
+          },
+          "show_missions": {
+            "description": "미션으로 이동합니다."
+          },
+          "show_exocomp": {
+            "description": "엑소콤프 화면으로 이동합니다."
+          },
+          "show_lookup": {
+            "description": "⚠️ 실험 기능: 북마크 > 조회 화면을 표시합니다."
+          },
+          "action_queue": {
+            "description": "키르샤라 유물이 필요합니다."
+          }
+        },
+        "control": {
+          "queue_enabled": {
+            "description": "키르샤라 유물이 있으면 대기열을 기본으로 활성화합니다."
+          },
+          "select_timer": {
+            "description": "함선 1~8 선택/위치 찾기의 두 번 누르기 간격입니다. 값이 낮을수록 더 빨리 두 번 눌러야 합니다. 기본값은 500ms입니다."
+          }
+        },
+        "graphics": {
+          "allow_cursor": {
+            "description": "게임이 시스템 커서를 바꾸도록 허용합니다. 기본값은 켜짐입니다."
+          },
+          "transition_time": {
+            "description": "화면 전환 사이의 대기 시간입니다. 현재는 값을 읽기만 하고 적용하지 않습니다."
+          }
+        },
+        "sync": {
+          "away_assignments": {
+            "description": "원정 팀 배정 데이터를 동기화합니다."
+          },
+          "battlelogs": {
+            "description": "전투 기록을 동기화합니다."
+          },
+          "buffs": {
+            "description": "버프 데이터를 동기화합니다."
+          },
+          "buildings": {
+            "description": "건물 데이터를 동기화합니다."
+          },
+          "haven": {
+            "description": "헤이븐 데이터를 동기화합니다."
+          },
+          "inventory": {
+            "description": "인벤토리 데이터를 동기화합니다."
+          },
+          "jobs": {
+            "description": "작업 데이터를 동기화합니다."
+          },
+          "missions": {
+            "description": "미션 데이터를 동기화합니다."
+          },
+          "officers": {
+            "description": "보유 장교 데이터를 동기화합니다."
+          },
+          "research": {
+            "description": "연구 데이터를 동기화합니다."
+          },
+          "resources": {
+            "description": "자원 데이터를 동기화합니다."
+          },
+          "ships": {
+            "description": "보유 함선 데이터를 동기화합니다."
+          },
+          "slots": {
+            "description": "슬롯 데이터를 동기화합니다."
+          },
+          "tech": {
+            "description": "보유한 금지된 기술 데이터를 동기화합니다."
+          },
+          "traits": {
+            "description": "특성 데이터를 동기화합니다."
+          },
+          "debug": {
+            "description": "동기화 디버그를 활성화합니다. 동기화 로그가 필요합니다."
+          },
+          "logging": {
+            "description": "동기화 로그를 활성화합니다."
+          },
+          "verify_ssl": {
+            "description": "SSL 인증서를 확인합니다."
           }
         }
       },
@@ -207,7 +301,14 @@
         "AbandonedTerritory": "영역 포기",
         "Achievement": "업적 달성",
         "WarchestProgress": "전리품 상자 진행 상황",
-        "WarchestFull": "전리품 상자 가득 참"
+        "WarchestFull": "전리품 상자 가득 참",
+        "StrikeHit": "공격 성공",
+        "StrikeDefeat": "공격 실패"
+      },
+      "subgroups": {
+        "patches": {
+          "leave_well_alone": "되도록 바꾸지 마세요"
+        }
       }
     }
   }

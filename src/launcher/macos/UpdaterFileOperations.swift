@@ -68,7 +68,7 @@ func deleteGamePaths(_ relativePaths: [String], gamePath: String, preservingStag
       logger.debug("Deleted obsolete game file \(relativePath, privacy: .public)")
     } catch {
       logger.error(
-        "오래된 게임 파일 삭제 오류 \(relativePath, privacy: .public): \(error.localizedDescription, privacy: .public)"
+        "오래된 게임 파일을 삭제하지 못했습니다(\(relativePath, privacy: .public)): \(error.localizedDescription, privacy: .public)"
       )
       throw error
     }

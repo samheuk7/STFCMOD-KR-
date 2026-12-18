@@ -41,5 +41,5 @@ pull request, fork, 태그, 보호되지 않은 ref 및 다른 저장소는 대�
 표식은 DLL 버전 리소스의 `Comments`에 있는 `stfc-identity-v1`입니다.
 이 표식만으로 권한을 부여하거나 신뢰하지 마세요.
 
-STFC Mod Bridge를 포함한 하위 사용자는 증명이 확인된 upstream 아티팩트를 사용할 수 있고 증명 정책을 별도로 검토할 때까지
+STFC Mod Bridge를 포함한 다운스트림 프로젝트는 증명이 확인된 upstream 아티팩트를 사용할 수 있고 증명 정책을 별도로 검토할 때까지
 검토된 정확한 파일 크기 및 SHA-256 허용 목록을 유지해야 합니다.

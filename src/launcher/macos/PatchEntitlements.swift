@@ -30,11 +30,11 @@ enum EntitlementError: LocalizedError {
     case .gamePathNotFound:
       return "게임 실행 파일 경로를 찾을 수 없습니다."
     case .gameRunning:
-      return "런처가 서명을 업데이트하기 전에 게임을 종료해 주세요."
+      return "런처가 게임 서명을 바꾸려면 먼저 게임을 종료해 주세요."
     case .accessNotGranted:
       return "모드를 활성화하려면 런처가 게임 번들에 접근할 수 있어야 합니다."
     case .wrongBundleSelected(let path):
-      return "\(path)은(는) 스타트렉 플릿 커맨드 앱이 아닙니다."
+      return "선택한 항목은 스타트렉 플릿 커맨드 앱이 아닙니다: \(path)"
     case .entitlementVerificationFailed:
       return "게임 권한을 확인하지 못했습니다."
     case .entitlementApplicationFailed:
@@ -151,7 +151,7 @@ private func requestGameBundleAccess(gameAppPath: String, gamePath: String) -> U
   DispatchQueue.main.async {
     let panel = NSOpenPanel()
     panel.message = """
-      모드를 불러오려면 STFC Community Mod가 게임의 서명을 다시 해야 합니다.
+      모드를 불러오려면 STFC Community Mod가 게임에 다시 서명해야 합니다.
 
       변경할 파일: \(gamePath)
 

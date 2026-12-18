@@ -4,7 +4,7 @@
   <img src="https://repository-images.githubusercontent.com/693298224/6a87716f-3dbb-48a5-80e0-709e0a1ad133" alt="STFC Community Mod">
 </p>
 
-이 저장소는 STFC 한국 유저를 위해 STFC Community Mod의 사용자 표시 문구와 안내를 한국어화하고, 모드 편집과 사용자 기여를 돕는 커뮤니티 프로젝트입니다.
+이 저장소는 STFC 한국 플레이어를 위해 STFC Community Mod의 사용자 표시 문구와 안내를 한국어화하고, 모드 편집과 사용자 기여를 돕는 커뮤니티 프로젝트입니다.
 원본 프로젝트는 [STFC-Mod/mod](https://github.com/STFC-Mod/mod)입니다.
 게임 용어는 Scopely의 [한국어 도움말 센터](https://scopely.helpshift.com/hc/ko/19-star-trek-fleet-command/)와 공식 게임 안내의 표기를 따릅니다.
 
@@ -48,12 +48,12 @@ Scopely가 운영하는 [STFC Creator Spotlight](https://startrekfleetcommand.co
 
 ## 프로젝트 정보
 
-프로젝트는 [코드 기여](https://github.com/STFC-Mod/mod/blob/dev/CONTRIBUTING.md)와
-후원([GitHub Sponsors](https://github.com/sponsors/samheuk7) · [Buy Me a Coffee](https://buymeacoffee.com/sanbeom))을 받고 있습니다.
+원본 프로젝트는 [코드 기여](https://github.com/STFC-Mod/mod/blob/dev/CONTRIBUTING.md)를 받고 있고,
+이 한국어 저장소는 후원([GitHub Sponsors](https://github.com/sponsors/samheuk7) · [Buy Me a Coffee](https://buymeacoffee.com/sanbeom))을 받고 있습니다.
 
 기록된 릴리스 내역은 [변경 기록](CHANGELOG.md)을 참고하세요.
 
 이 저장소의 번역 자료는 원본 프로젝트와 동일한 [GNU GPLv3 라이선스](LICENSE)로 공개합니다.
 [제3자 고지](https://github.com/STFC-Mod/mod/blob/dev/docs/THIRD_PARTY.md)와
 [Windows DLL 검증 안내](https://github.com/STFC-Mod/mod/blob/dev/docs/WINDOWS_DLL_PROVENANCE.md)도 확인할 수 있습니다.
-이 저장소에 포함되지 않은 기능의 계정 안전성은 보장되지 않습니다.
+이 저장소 밖에서 추가한 기능은 계정 안전을 보장하지 않습니다.
