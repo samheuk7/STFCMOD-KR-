@@ -251,7 +251,7 @@ free_resize = true
 # 모두 돕기, 교전, 획득 버튼 아래에 은하계 이상 현상의 남은 시간을 표시합니다.
 galactic_anomaly_timer = false
 
-# 현재 행성계에서 가장 먼저 끝나는 미러 공간 함선 카운트다운을 같은 HUD 패널에 표시합니다.
+# 현재 행성계에서 가장 먼저 끝나는 미러 우주 함선 카운트다운을 같은 HUD 패널에 표시합니다.
 # 두 HUD 타이머 모두 [patches]의 `galacticanomalytimerhooks` 설정을 사용합니다.
 mirror_space_timer = false
 
